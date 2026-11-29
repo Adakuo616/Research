@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-11-28T11:53+08:00",
-  "since": "2026-11-21",
+  "updated": "2026-11-29T11:01+08:00",
+  "since": "2026-11-22",
   "branch": "claude/quirky-faraday-2lk8w8",
-  "new_today": 21,
+  "new_today": 6,
   "summarised": 0,
-  "total": 304
+  "total": 310
  },
  "sources": {
   "tags": [
@@ -201,6 +201,111 @@
   ]
  },
  "feed": [
+  {
+   "doi": "10.1016/j.ejor.2026.11.023",
+   "url": "https://doi.org/10.1016/j.ejor.2026.11.023",
+   "j": "ejor",
+   "journal": "European Journal of Operational Research",
+   "title": "Resource and precedence-constrained parallel machine scheduling with uncertain processing times: Formulations and a logic-based benders decomposition approach",
+   "authors": "Changxin Cao, Zhenzhen Zhang, Roberto Baldacci",
+   "online": "2026-11-28",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "pm"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-11-29"
+  },
+  {
+   "doi": "10.1016/j.ijproman.2026.102945",
+   "url": "https://doi.org/10.1016/j.ijproman.2026.102945",
+   "j": "ijpm",
+   "journal": "International Journal of Project Management",
+   "title": "A socio-technical engagement model to deliver digital transformation projects",
+   "authors": "Annlizé Marnewick, Carl Marnewick",
+   "online": "2026-11-28",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "pm"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-11-29"
+  },
+  {
+   "doi": "10.1177/1748006x261507130",
+   "url": "https://doi.org/10.1177/1748006x261507130",
+   "j": "pio",
+   "journal": "Proceedings of IMechE Part O: Journal of Risk and Reliability",
+   "title": "Reliability analysis of repairable systems using the arithmetic reduction of degradation with memory one (ARD\n                    \n                      1\n                    \n                    ) model: An application to industrial bag filter data",
+   "authors": "George Anderson Alves dos Santos, Paulo Henrique Ferreira da Silv, Adriane Caroline Teixeira Portela, Maria Luíza Guerra de Toledo, Lia Hanna Martins Morita, Vera Lucia Damasceno Tomazella, et al.",
+   "online": "2026-11-28",
+   "published": "2026-11-27",
+   "abstract": "This paper introduces an extended reliability modeling framework for repairable systems under imperfect maintenance by integrating a Wiener-based degradation process with a dynamic version of the Arithmetic Reduction of Degradation with memory one (ARD 1 ) model. Unlike traditional approaches, the proposed method generalizes parameter estimation for multiple independent systems and allows the degradation-reduction rate to vary across maintenance interventions and systems ( ρ l , j ), capturing time-varying maintenance effectiveness. The model assumes a fully observed degradation path, with measurements taken immediately before and after each repair, as well as during intervals between interventions. Parameter estimation is performed via maximum likelihood, and simulation studies suggest that the estimators are asymptotically unbiased and consistent. A key innovation of this work lies in its application to real-world data from a bag filter system in an industrial plant, where degradation measurements (pressure differentials) were collected over time. The model’s ability to evaluate maintenance effectiveness and predict reliability is highlighted, providing actionable insights for de",
+   "tags": [
+    "reliability",
+    "simulation"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-11-29"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.114002",
+   "url": "https://doi.org/10.1016/j.ress.2026.114002",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Risk-Based Resilience Assessment and Component Importance Analysis for Nuclear Power Plants under Seismic Events",
+   "authors": "Changuk Mun, Daegi Hahm, Minkyu Kim, Jung Han Kim, Shinyoung Kwag",
+   "online": "2026-11-28",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "reliability",
+    "risk"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-11-29"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113966",
+   "url": "https://doi.org/10.1016/j.ress.2026.113966",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "A model lightweighting method for remaining useful life prediction models considering structural uncertainty",
+   "authors": "Jize Wan, Zhen Liu, Hang Geng, Jingyuan Wang, Xiaowu Chen",
+   "online": "2026-11-28",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-11-29"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113976",
+   "url": "https://doi.org/10.1016/j.ress.2026.113976",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Unifying Classical Network Reliability and Functional Degradation: An Adaptive Algebraic Approach Using Hosoya and M-Polynomials",
+   "authors": "Claudio M. Rocco S",
+   "online": "2026-11-28",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "reliability",
+    "sfn"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-11-29"
+  },
   {
    "doi": "10.1016/j.ress.2026.113994",
    "url": "https://doi.org/10.1016/j.ress.2026.113994",
@@ -5455,8 +5560,8 @@
    "name": "林一貴 Yi-Kuei Lin",
    "orcid": "0000-0001-8049-5696",
    "stats": {
-    "cites": 5247,
-    "h": 35,
+    "cites": 5259,
+    "h": 36,
     "i10": 149,
     "works": 315,
     "source": "OpenAlex"
@@ -6885,21 +6990,21 @@
     {
      "year": 2013,
      "date": "2013-03-01",
-     "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
-     "authors": "YK Lin, PC Chang",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 43,
-     "doi": "https://doi.org/10.1109/tr.2012.2220898",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-03-01",
      "title": "Graphical-based reliability evaluation of multiple distinct production lines",
      "authors": "YK Lin, PC Chang",
      "venue": "Journal of Systems Science and Systems Engineering",
      "cites": 3,
      "doi": "https://doi.org/10.1007/s11518-013-5208-7",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-03-01",
+     "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
+     "authors": "YK Lin, PC Chang",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 43,
+     "doi": "https://doi.org/10.1109/tr.2012.2220898",
      "first_seen": ""
     },
     {
@@ -8028,7 +8133,7 @@
    "name": "張秉宸 Ping-Chen Chang",
    "orcid": "0000-0001-5563-2580",
    "stats": {
-    "cites": 1391,
+    "cites": 1394,
     "h": 23,
     "i10": 45,
     "works": 106,
@@ -8194,6 +8299,16 @@
      "cites": 33,
      "doi": "https://doi.org/10.1016/j.aquaeng.2022.102290",
      "first_seen": ""
+    },
+    {
+     "year": 2022,
+     "date": "2022-05-01",
+     "title": "A multi-state network to evaluate network reliability with maximal and minimal capacity vectors by using recursive sum of disjoint products",
+     "authors": "DH Huang, PC Chang, YK Lin",
+     "venue": "Expert Systems with Applications",
+     "cites": 37,
+     "doi": "https://doi.org/10.1016/j.eswa.2021.116421",
+     "first_seen": "2026-11-29"
     },
     {
      "year": 2022,
@@ -8558,12 +8673,12 @@
     {
      "year": 2013,
      "date": "2013-01-01",
-     "title": "Reliability-Based Performance Evaluation for a Stochastic Project Network Under Time and Budget Thresholds",
-     "authors": "YK Lin, PC Chang, SY Li",
+     "title": "System Reliability and Decision Making for a Production System with Intersectional Lines",
+     "authors": "YK Lin, PC Chang, KJ Hsueh",
      "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
      "cites": 0,
-     "doi": "https://doi.org/10.1007/978-981-4451-98-7_30",
-     "first_seen": "2026-11-27"
+     "doi": "https://doi.org/10.1007/978-981-4451-98-7_31",
+     "first_seen": "2026-11-29"
     },
     {
      "year": 2012,
@@ -8751,7 +8866,7 @@
    "name": "葉承達 Cheng-Ta Yeh",
    "orcid": "0000-0003-1916-6564",
    "stats": {
-    "cites": 852,
+    "cites": 854,
     "h": 18,
     "i10": 25,
     "works": 43,
@@ -9720,6 +9835,16 @@
      "cites": 34,
      "doi": "https://doi.org/10.1016/j.cie.2013.06.019",
      "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-10-01",
+     "title": "System reliability evaluation of a touch panel manufacturing system with defect rate and reworking",
+     "authors": "YK Lin, CF Huang, PC Chang",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 22,
+     "doi": "https://doi.org/10.1016/j.ress.2013.04.007",
+     "first_seen": "2026-11-29"
     },
     {
      "year": 2013,
@@ -10713,7 +10838,7 @@
    "name": "葉維彰 Wei-Chang Yeh",
    "orcid": "0000-0001-7393-0768",
    "stats": {
-    "cites": 10073,
+    "cites": 10082,
     "h": 55,
     "i10": 193,
     "works": 373,
@@ -10916,7 +11041,7 @@
      "title": "A Lightweight Breast Cancer Mass Classification Model Utilizing Simplified Swarm Optimization and Knowledge Distillation",
      "authors": "WC Yeh, WC Shia, YT Hsu, CH Huang, YS Lee",
      "venue": "Bioengineering",
-     "cites": 6,
+     "cites": 7,
      "doi": "https://doi.org/10.3390/bioengineering12060640",
      "first_seen": "2026-11-14"
     },
@@ -11119,6 +11244,16 @@
      "cites": 15,
      "doi": "https://doi.org/10.1016/j.cie.2023.109221",
      "first_seen": ""
+    },
+    {
+     "year": 2023,
+     "date": "2023-03-07",
+     "title": "Using deep learning  to identify the stenosis of the vertebral foramen and intervertebral canal accurately with the index IoU",
+     "authors": "CY Wu, WC Yeh, CW Hsu, SM Chang, ZJ Lin, CL Hsieh",
+     "venue": "—",
+     "cites": 1,
+     "doi": "https://doi.org/10.21203/rs.3.rs-2601535/v1",
+     "first_seen": "2026-11-29"
     },
     {
      "year": 2023,
@@ -11632,16 +11767,6 @@
     },
     {
      "year": 2017,
-     "date": "2017-01-31",
-     "title": "Simplified swarm optimisation for the solar cell models parameter estimation problem",
-     "authors": "W Yeh, P Lin, C Huang",
-     "venue": "IET Renewable Power Generation",
-     "cites": 27,
-     "doi": "https://doi.org/10.1049/iet-rpg.2016.0473",
-     "first_seen": "2026-11-27"
-    },
-    {
-     "year": 2017,
      "date": "2017-01-03",
      "title": "Correction: A New Soft Computing Method for K-Harmonic Means Clustering",
      "authors": "WC Yeh, Y Jiang, YF Chen, Z Chen",
@@ -11698,16 +11823,6 @@
      "venue": "IEEE Transactions on Reliability",
      "cites": 31,
      "doi": "https://doi.org/10.1109/tr.2016.2570552",
-     "first_seen": ""
-    },
-    {
-     "year": 2016,
-     "date": "2016-07-01",
-     "title": "A simplified swarm optimization for object tracking",
-     "authors": "Guang Liu, Yuk Ying Chung, Wei-Chang Yeh",
-     "venue": "2016 International Joint Conference on Neural Networks (IJCNN)",
-     "cites": 1,
-     "doi": "https://doi.org/10.1109/ijcnn.2016.7727195",
      "first_seen": ""
     },
     {
@@ -11768,16 +11883,6 @@
      "venue": "Knowledge-Based Systems",
      "cites": 42,
      "doi": "https://doi.org/10.1016/j.knosys.2015.02.022",
-     "first_seen": ""
-    },
-    {
-     "year": 2015,
-     "date": "2015-07-01",
-     "title": "Solving reliability redundancy allocation problems with orthogonal simplified swarm optimization",
-     "authors": "WC Yeh, VYY Chung, Yun-Zhi Jiang, Xiangjian He",
-     "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
-     "cites": 2,
-     "doi": "https://doi.org/10.1109/ijcnn.2015.7280420",
      "first_seen": ""
     },
     {
@@ -12563,21 +12668,21 @@
     {
      "year": 2002,
      "date": "2002-11-01",
-     "title": "Search for all d-Mincuts of a limited-flow network",
-     "authors": "WC Yeh",
-     "venue": "Computers & Operations Research",
-     "cites": 41,
-     "doi": "https://doi.org/10.1016/s0305-0548(01)00062-4",
-     "first_seen": ""
-    },
-    {
-     "year": 2002,
-     "date": "2002-11-01",
      "title": "Multistate-node acyclic network reliability evaluation",
      "authors": "WC Yeh",
      "venue": "Reliability Engineering & System Safety",
      "cites": 21,
      "doi": "https://doi.org/10.1016/s0951-8320(02)00114-x",
+     "first_seen": ""
+    },
+    {
+     "year": 2002,
+     "date": "2002-11-01",
+     "title": "Search for all d-Mincuts of a limited-flow network",
+     "authors": "WC Yeh",
+     "venue": "Computers & Operations Research",
+     "cites": 41,
+     "doi": "https://doi.org/10.1016/s0305-0548(01)00062-4",
      "first_seen": ""
     },
     {
@@ -13478,7 +13583,7 @@
      "doi": "10.1142/s0219525911003281",
      "title": "QUICKEST PATHS IN SIMULATIONS OF PEDESTRIANS",
      "year": 2011,
-     "cites": 51,
+     "cites": 52,
      "venue": "Advances in Complex Systems",
      "authors": "TOBIAS KRETZ, ANDREE GROßE, STEFAN HENGST, LUKAS KAUTZSCH, ANDREJ POHLMANN, et al.",
      "group": "application",
@@ -13508,7 +13613,7 @@
      "doi": "10.1088/1742-5468/2009/03/p03012",
      "title": "Pedestrian traffic: on the quickest path",
      "year": 2009,
-     "cites": 63,
+     "cites": 64,
      "venue": "Journal of Statistical Mechanics: Theory and Experiment",
      "authors": "Tobias Kretz",
      "group": "application",
