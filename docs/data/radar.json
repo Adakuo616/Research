@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-11-29T11:01+08:00",
-  "since": "2026-11-22",
+  "updated": "2026-11-30T11:24+08:00",
+  "since": "2026-11-23",
   "branch": "claude/quirky-faraday-2lk8w8",
-  "new_today": 6,
+  "new_today": 0,
   "summarised": 0,
   "total": 310
  },
@@ -5560,7 +5560,7 @@
    "name": "林一貴 Yi-Kuei Lin",
    "orcid": "0000-0001-8049-5696",
    "stats": {
-    "cites": 5259,
+    "cites": 5264,
     "h": 36,
     "i10": 149,
     "works": 315,
@@ -7110,21 +7110,21 @@
     {
      "year": 2013,
      "date": "2013-01-01",
-     "title": "Reliability-Based Performance Evaluation for a Stochastic Project Network Under Time and Budget Thresholds",
-     "authors": "YK Lin, PC Chang, SY Li",
-     "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
-     "cites": 0,
-     "doi": "https://doi.org/10.1007/978-981-4451-98-7_30",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-01-01",
      "title": "System Reliability and Decision Making for a Production System with Intersectional Lines",
      "authors": "YK Lin, PC Chang, KJ Hsueh",
      "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
      "cites": 0,
      "doi": "https://doi.org/10.1007/978-981-4451-98-7_31",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-01-01",
+     "title": "Reliability-Based Performance Evaluation for a Stochastic Project Network Under Time and Budget Thresholds",
+     "authors": "YK Lin, PC Chang, SY Li",
+     "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
+     "cites": 0,
+     "doi": "https://doi.org/10.1007/978-981-4451-98-7_30",
      "first_seen": ""
     },
     {
@@ -7160,16 +7160,6 @@
     {
      "year": 2012,
      "date": "2012-12-01",
-     "title": "Search for All Minimal Paths in a General Large Flow Network",
-     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 82,
-     "doi": "https://doi.org/10.1109/tr.2012.2220897",
-     "first_seen": ""
-    },
-    {
-     "year": 2012,
-     "date": "2012-12-01",
      "title": "Reliability evaluation of a computer network in cloud computing environment subject to maintenance budget",
      "authors": "YK Lin, PC Chang",
      "venue": "Applied Mathematics and Computation",
@@ -7185,6 +7175,16 @@
      "venue": "Computers & Industrial Engineering",
      "cites": 30,
      "doi": "https://doi.org/10.1016/j.cie.2012.06.023",
+     "first_seen": ""
+    },
+    {
+     "year": 2012,
+     "date": "2012-12-01",
+     "title": "Search for All Minimal Paths in a General Large Flow Network",
+     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 82,
+     "doi": "https://doi.org/10.1109/tr.2012.2220897",
      "first_seen": ""
     },
     {
@@ -7650,21 +7650,21 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "A stochastic model to study the system capacity for supply chains in terms of minimal cuts",
-     "authors": "YK Lin",
-     "venue": "International Journal of Production Economics",
-     "cites": 19,
-     "doi": "https://doi.org/10.1016/j.ijpe.2009.10.022",
-     "first_seen": ""
-    },
-    {
-     "year": 2010,
-     "date": "2010-03-01",
      "title": "Spare Routing Reliability for a Stochastic Flow Network Through Two Minimal Paths Under Budget Constraint",
      "authors": "Yi-Kuei Lin",
      "venue": "IEEE Transactions on Reliability",
      "cites": 20,
      "doi": "https://doi.org/10.1109/tr.2010.2040765",
+     "first_seen": ""
+    },
+    {
+     "year": 2010,
+     "date": "2010-03-01",
+     "title": "A stochastic model to study the system capacity for supply chains in terms of minimal cuts",
+     "authors": "YK Lin",
+     "venue": "International Journal of Production Economics",
+     "cites": 19,
+     "doi": "https://doi.org/10.1016/j.ijpe.2009.10.022",
      "first_seen": ""
     },
     {
@@ -8302,16 +8302,6 @@
     },
     {
      "year": 2022,
-     "date": "2022-05-01",
-     "title": "A multi-state network to evaluate network reliability with maximal and minimal capacity vectors by using recursive sum of disjoint products",
-     "authors": "DH Huang, PC Chang, YK Lin",
-     "venue": "Expert Systems with Applications",
-     "cites": 37,
-     "doi": "https://doi.org/10.1016/j.eswa.2021.116421",
-     "first_seen": "2026-11-29"
-    },
-    {
-     "year": 2022,
      "date": "2022-04-01",
      "title": "MC-based simulation approach for two-terminal multi-state network reliability evaluation without knowing d-MCs",
      "authors": "PC Chang",
@@ -8633,21 +8623,21 @@
     {
      "year": 2013,
      "date": "2013-03-01",
-     "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
-     "authors": "YK Lin, PC Chang",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 43,
-     "doi": "https://doi.org/10.1109/tr.2012.2220898",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-03-01",
      "title": "Graphical-based reliability evaluation of multiple distinct production lines",
      "authors": "YK Lin, PC Chang",
      "venue": "Journal of Systems Science and Systems Engineering",
      "cites": 3,
      "doi": "https://doi.org/10.1007/s11518-013-5208-7",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-03-01",
+     "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
+     "authors": "YK Lin, PC Chang",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 43,
+     "doi": "https://doi.org/10.1109/tr.2012.2220898",
      "first_seen": ""
     },
     {
@@ -8866,8 +8856,8 @@
    "name": "葉承達 Cheng-Ta Yeh",
    "orcid": "0000-0003-1916-6564",
    "stats": {
-    "cites": 854,
-    "h": 18,
+    "cites": 855,
+    "h": 19,
     "i10": 25,
     "works": 43,
     "source": "OpenAlex"
@@ -9329,10 +9319,10 @@
    "name": "黃誠甫 Cheng-Fu Huang",
    "orcid": "0000-0002-9043-4675",
    "stats": {
-    "cites": 1138,
+    "cites": 1140,
     "h": 22,
     "i10": 39,
-    "works": 107,
+    "works": 113,
     "source": "OpenAlex"
    },
    "works": [
@@ -10838,7 +10828,7 @@
    "name": "葉維彰 Wei-Chang Yeh",
    "orcid": "0000-0001-7393-0768",
    "stats": {
-    "cites": 10082,
+    "cites": 10087,
     "h": 55,
     "i10": 193,
     "works": 373,
@@ -11188,11 +11178,11 @@
     {
      "year": 2024,
      "date": "2024-01-01",
-     "title": "Simplified Swarm Optimisation for CNN Hyperparameters: A sound classification approach",
-     "authors": "WC Yeh, Z Liu",
+     "title": "Simplified swarm optimisation for CNN hyperparameters: a sound classification approach",
+     "authors": "Z Liu, WC Yeh",
      "venue": "International Journal of Web and Grid Services",
      "cites": 2,
-     "doi": "https://doi.org/10.1504/ijwgs.2024.10062236",
+     "doi": "https://doi.org/10.1504/ijwgs.2024.137557",
      "first_seen": ""
     },
     {
@@ -11487,6 +11477,16 @@
     },
     {
      "year": 2021,
+     "date": "2021-10-01",
+     "title": "DLEA: A dynamic learning evolution algorithm for many-objective optimization",
+     "authors": "G Li, GG Wang, J Dong, WC Yeh, K Li",
+     "venue": "Information Sciences",
+     "cites": 42,
+     "doi": "https://doi.org/10.1016/j.ins.2021.05.064",
+     "first_seen": "2026-11-30"
+    },
+    {
+     "year": 2021,
      "date": "2021-07-24",
      "title": "Simplified Swarm Optimization for the Heterogeneous Fleet Vehicle Routing Problem with Time-Varying Continuous Speed Function",
      "authors": "WC Yeh, SY Tan",
@@ -11524,6 +11524,16 @@
      "cites": 28,
      "doi": "https://doi.org/10.1016/j.ress.2020.107202",
      "first_seen": ""
+    },
+    {
+     "year": 2020,
+     "date": "2020-11-27",
+     "title": "Using Simplified Swarm Optimization on Multiloop Fuzzy PID Controller Tuning Design for Flow and Temperature Control System",
+     "authors": "TY Wu, YZ Jiang, YZ Su, WC Yeh",
+     "venue": "Applied Sciences",
+     "cites": 28,
+     "doi": "https://doi.org/10.3390/app10238472",
+     "first_seen": "2026-11-30"
     },
     {
      "year": 2020,
@@ -11588,16 +11598,6 @@
     {
      "year": 2019,
      "date": "2019-12-01",
-     "title": "A novel boundary swarm optimization method for reliability redundancy allocation problems",
-     "authors": "WC Yeh",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 51,
-     "doi": "https://doi.org/10.1016/j.ress.2018.02.002",
-     "first_seen": ""
-    },
-    {
-     "year": 2019,
-     "date": "2019-12-01",
      "title": "A new harmonic continuous simplified swarm optimization",
      "authors": "WC Yeh",
      "venue": "Applied Soft Computing",
@@ -11607,11 +11607,21 @@
     },
     {
      "year": 2019,
+     "date": "2019-12-01",
+     "title": "A novel boundary swarm optimization method for reliability redundancy allocation problems",
+     "authors": "WC Yeh",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 51,
+     "doi": "https://doi.org/10.1016/j.ress.2018.02.002",
+     "first_seen": ""
+    },
+    {
+     "year": 2019,
      "date": "2019-11-01",
      "title": "Fog computing task scheduling optimization based on multi-objective simplified swarm optimization",
      "authors": "WC Yeh, CM Lai, KC Tseng",
      "venue": "Journal of Physics: Conference Series",
-     "cites": 11,
+     "cites": 12,
      "doi": "https://doi.org/10.1088/1742-6596/1411/1/012007",
      "first_seen": ""
     },
@@ -11767,6 +11777,16 @@
     },
     {
      "year": 2017,
+     "date": "2017-01-31",
+     "title": "Simplified swarm optimisation for the solar cell models parameter estimation problem",
+     "authors": "W Yeh, P Lin, C Huang",
+     "venue": "IET Renewable Power Generation",
+     "cites": 27,
+     "doi": "https://doi.org/10.1049/iet-rpg.2016.0473",
+     "first_seen": "2026-11-30"
+    },
+    {
+     "year": 2017,
      "date": "2017-01-03",
      "title": "Correction: A New Soft Computing Method for K-Harmonic Means Clustering",
      "authors": "WC Yeh, Y Jiang, YF Chen, Z Chen",
@@ -11884,6 +11904,16 @@
      "cites": 42,
      "doi": "https://doi.org/10.1016/j.knosys.2015.02.022",
      "first_seen": ""
+    },
+    {
+     "year": 2015,
+     "date": "2015-07-01",
+     "title": "Solving reliability redundancy allocation problems with orthogonal simplified swarm optimization",
+     "authors": "WC Yeh, VYY Chung, Yun-Zhi Jiang, Xiangjian He",
+     "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
+     "cites": 2,
+     "doi": "https://doi.org/10.1109/ijcnn.2015.7280420",
+     "first_seen": "2026-11-30"
     },
     {
      "year": 2015,
@@ -12288,16 +12318,6 @@
     {
      "year": 2011,
      "date": "2011-01-01",
-     "title": "Simplified Swarm Optimization for Life Log Data Mining",
-     "authors": "C Bae, WC Yeh, YY Chung",
-     "venue": "Lecture Notes in Electrical Engineering IT Convergence and Services",
-     "cites": 2,
-     "doi": "https://doi.org/10.1007/978-94-007-2598-0_62",
-     "first_seen": "2026-11-26"
-    },
-    {
-     "year": 2011,
-     "date": "2011-01-01",
      "title": "Feasible prediction in S-system models of genetic networks",
      "authors": "WC Yeh, WB Lin, TJ Hsieh, SL Liu",
      "venue": "Expert Systems with Applications",
@@ -12458,21 +12478,21 @@
     {
      "year": 2008,
      "date": "2008-03-01",
-     "title": "The Extension of Universal Generating Function Method to Search for All One-to-Many $d$-Minimal Paths of Acyclic Multi-State-Arc Flow-Conservation Networks",
-     "authors": "Wei-Chang Yeh",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 19,
-     "doi": "https://doi.org/10.1109/tr.2007.911260",
-     "first_seen": ""
-    },
-    {
-     "year": 2008,
-     "date": "2008-03-01",
      "title": "A Greedy Branch-and-Bound Inclusion-Exclusion Algorithm for Calculating the Exact Multi-State Network Reliability",
      "authors": "Wei-Chang Yeh",
      "venue": "IEEE Transactions on Reliability",
      "cites": 64,
      "doi": "https://doi.org/10.1109/tr.2008.916871",
+     "first_seen": ""
+    },
+    {
+     "year": 2008,
+     "date": "2008-03-01",
+     "title": "The Extension of Universal Generating Function Method to Search for All One-to-Many $d$-Minimal Paths of Acyclic Multi-State-Arc Flow-Conservation Networks",
+     "authors": "Wei-Chang Yeh",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 19,
+     "doi": "https://doi.org/10.1109/tr.2007.911260",
      "first_seen": ""
     },
     {
