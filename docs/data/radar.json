@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-11-30T11:24+08:00",
-  "since": "2026-11-23",
+  "updated": "2026-12-01T18:50+08:00",
+  "since": "2026-11-24",
   "branch": "claude/quirky-faraday-2lk8w8",
-  "new_today": 0,
+  "new_today": 14,
   "summarised": 0,
-  "total": 310
+  "total": 324
  },
  "sources": {
   "tags": [
@@ -201,6 +201,249 @@
   ]
  },
  "feed": [
+  {
+   "doi": "10.1016/j.ress.2026.114004",
+   "url": "https://doi.org/10.1016/j.ress.2026.114004",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Dynamic Resilience Assessment and Adaptive Resource Allocation for Networked Protective Systems Using Hierarchical Stackelberg Reinforcement Learning",
+   "authors": "Ruth Hammond, Shabnam Rezapour",
+   "online": "2026-12-01",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "agent",
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113979",
+   "url": "https://doi.org/10.1016/j.ress.2026.113979",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Optimal Maintenance Policies for Two-Unit Parallel Systems under a Given Mission Time",
+   "authors": "Xujie Jia, Xueli Gao, Lirong Cui",
+   "online": "2026-12-01",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ijproman.2026.102946",
+   "url": "https://doi.org/10.1016/j.ijproman.2026.102946",
+   "j": "ijpm",
+   "journal": "International Journal of Project Management",
+   "title": "Seeing, Sensing and Acting - Psychological Safety and Project Leadership",
+   "authors": "Sara Hajikazemi",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "risk",
+    "pm"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1007/s40997-026-01075-1",
+   "url": "https://doi.org/10.1007/s40997-026-01075-1",
+   "j": "ijst",
+   "journal": "Iranian Journal of Science and Technology, Trans. Mechanical Engineering",
+   "title": "Wavelet Transform Based Time-Frequency Techniques for Rolling Element Bearing Fault Diagnosis: A Review",
+   "authors": "Nitin Upadhyay, Pavan Kumar Kankar",
+   "online": "2026-11-30",
+   "published": "2026-11-30",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113936",
+   "url": "https://doi.org/10.1016/j.ress.2026.113936",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "A renormalization group framework for topological defect pinning and connectivity reliability enhancement in spatially disordered networks",
+   "authors": "Yongxin Zhang, Guangqiang Tian",
+   "online": "2026-11-30",
+   "published": "2027-04-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113981",
+   "url": "https://doi.org/10.1016/j.ress.2026.113981",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "An Opportunistic Maintenance Framework for Multi-Component Systems with Cost and Downtime Optimization Perspectives",
+   "authors": "Şimal Ekin Çağlar, Demet Özgür-Ünlüakın",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113863",
+   "url": "https://doi.org/10.1016/j.ress.2026.113863",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Mathematical modelling of component dependencies in a multi-component system: Planning maintenance of membranes in reverse-osmosis desalination",
+   "authors": "Victor H.R. Lima, Rafael G.N. Paiva, Phuc Do, Cristiano A.V. Cavalcante, Frits van Rooij, Philip Scarf",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113938",
+   "url": "https://doi.org/10.1016/j.ress.2026.113938",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Deep reinforcement learning-based interdependent hypernetwork dismantling with impairing resilience",
+   "authors": "Bin Tang, Hanqiang Deng, Heng Zhang, Xinwei Liang, Jiarui Zhang, Jian Huang",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "agent",
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113939",
+   "url": "https://doi.org/10.1016/j.ress.2026.113939",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Bimodal topology and hybrid reinforcement learning for resilient distributed control systems against cascading failures",
+   "authors": "Yizhong Hu, Jianfeng Guan, Su Yao, Junxiang Jia, Mu Wang, Changqiao Xu",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "agent",
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.114005",
+   "url": "https://doi.org/10.1016/j.ress.2026.114005",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Reliability evaluation of post-earthquake rescue transportation networks under joint time-capacity constraints",
+   "authors": "Ce Wan, Hongjun Cui, Minqing Zhu",
+   "online": "2026-11-30",
+   "published": "2027-04-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.114003",
+   "url": "https://doi.org/10.1016/j.ress.2026.114003",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Software-hardware coupling-oriented reliability evaluation method for complex systems",
+   "authors": "Zijie Liu, Baoping Cai, Chao Yang, Yulong Yu, Guohao Zhai",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.113941",
+   "url": "https://doi.org/10.1016/j.ress.2026.113941",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Hierarchical reinforcement learning for robust redundancy allocation in large-scale systems under interval uncertainty and multiple redundancy structures",
+   "authors": "Baokun Wu, Xiang Jia, Lin Zhu, Bingyi Li, Miao Wang, Tianyu Liu",
+   "online": "2026-11-30",
+   "published": "2027-04-01",
+   "abstract": "",
+   "tags": [
+    "agent"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112554",
+   "url": "https://doi.org/10.1016/j.cie.2026.112554",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "Constrained multi-objective reinforcement learning for assembly sequence planning with decoupled safety enforcement",
+   "authors": "Wenhui Chen, Shuai Li, Yang Fu, Yigeng Wang, Liang Jin",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "agent",
+    "risk"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112553",
+   "url": "https://doi.org/10.1016/j.cie.2026.112553",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "Guarded mode commissioning for fault detection in drifting production systems",
+   "authors": "Ahmed Maged, Yan-Fu Li",
+   "online": "2026-11-30",
+   "published": "2026-11-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-01"
+  },
   {
    "doi": "10.1016/j.ejor.2026.11.023",
    "url": "https://doi.org/10.1016/j.ejor.2026.11.023",
@@ -5560,7 +5803,7 @@
    "name": "林一貴 Yi-Kuei Lin",
    "orcid": "0000-0001-8049-5696",
    "stats": {
-    "cites": 5264,
+    "cites": 5269,
     "h": 36,
     "i10": 149,
     "works": 315,
@@ -6086,16 +6329,6 @@
      "cites": 1,
      "doi": "https://doi.org/10.1177/1748006x211037137",
      "first_seen": ""
-    },
-    {
-     "year": 2021,
-     "date": "2021-06-01",
-     "title": "Method for integrating classical and network reliability: A time varying network reliability evaluation",
-     "authors": "P Chang, D Huang, L Fiondella, Y Lin, K Lai",
-     "venue": "Quality and Reliability Engineering International",
-     "cites": 5,
-     "doi": "https://doi.org/10.1002/qre.2932",
-     "first_seen": "2026-11-27"
     },
     {
      "year": 2021,
@@ -6990,21 +7223,21 @@
     {
      "year": 2013,
      "date": "2013-03-01",
-     "title": "Graphical-based reliability evaluation of multiple distinct production lines",
-     "authors": "YK Lin, PC Chang",
-     "venue": "Journal of Systems Science and Systems Engineering",
-     "cites": 3,
-     "doi": "https://doi.org/10.1007/s11518-013-5208-7",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-03-01",
      "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
      "authors": "YK Lin, PC Chang",
      "venue": "IEEE Transactions on Reliability",
      "cites": 43,
      "doi": "https://doi.org/10.1109/tr.2012.2220898",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-03-01",
+     "title": "Graphical-based reliability evaluation of multiple distinct production lines",
+     "authors": "YK Lin, PC Chang",
+     "venue": "Journal of Systems Science and Systems Engineering",
+     "cites": 3,
+     "doi": "https://doi.org/10.1007/s11518-013-5208-7",
      "first_seen": ""
     },
     {
@@ -7110,21 +7343,21 @@
     {
      "year": 2013,
      "date": "2013-01-01",
-     "title": "System Reliability and Decision Making for a Production System with Intersectional Lines",
-     "authors": "YK Lin, PC Chang, KJ Hsueh",
-     "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
-     "cites": 0,
-     "doi": "https://doi.org/10.1007/978-981-4451-98-7_31",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-01-01",
      "title": "Reliability-Based Performance Evaluation for a Stochastic Project Network Under Time and Budget Thresholds",
      "authors": "YK Lin, PC Chang, SY Li",
      "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
      "cites": 0,
      "doi": "https://doi.org/10.1007/978-981-4451-98-7_30",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-01-01",
+     "title": "System Reliability and Decision Making for a Production System with Intersectional Lines",
+     "authors": "YK Lin, PC Chang, KJ Hsueh",
+     "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
+     "cites": 0,
+     "doi": "https://doi.org/10.1007/978-981-4451-98-7_31",
      "first_seen": ""
     },
     {
@@ -7630,16 +7863,6 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Reliability of $k$ Separate Minimal Paths Under Both Time and Budget Constraints",
-     "authors": "Yi-Kuei Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 12,
-     "doi": "https://doi.org/10.1109/tr.2009.2035794",
-     "first_seen": ""
-    },
-    {
-     "year": 2010,
-     "date": "2010-03-01",
      "title": "A novel algorithm to evaluate the performance of stochastic transportation systems",
      "authors": "YK Lin",
      "venue": "Expert Systems with Applications",
@@ -7650,11 +7873,11 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Spare Routing Reliability for a Stochastic Flow Network Through Two Minimal Paths Under Budget Constraint",
+     "title": "Reliability of $k$ Separate Minimal Paths Under Both Time and Budget Constraints",
      "authors": "Yi-Kuei Lin",
      "venue": "IEEE Transactions on Reliability",
-     "cites": 20,
-     "doi": "https://doi.org/10.1109/tr.2010.2040765",
+     "cites": 12,
+     "doi": "https://doi.org/10.1109/tr.2009.2035794",
      "first_seen": ""
     },
     {
@@ -7665,6 +7888,16 @@
      "venue": "International Journal of Production Economics",
      "cites": 19,
      "doi": "https://doi.org/10.1016/j.ijpe.2009.10.022",
+     "first_seen": ""
+    },
+    {
+     "year": 2010,
+     "date": "2010-03-01",
+     "title": "Spare Routing Reliability for a Stochastic Flow Network Through Two Minimal Paths Under Budget Constraint",
+     "authors": "Yi-Kuei Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 20,
+     "doi": "https://doi.org/10.1109/tr.2010.2040765",
      "first_seen": ""
     },
     {
@@ -8133,7 +8366,7 @@
    "name": "張秉宸 Ping-Chen Chang",
    "orcid": "0000-0001-5563-2580",
    "stats": {
-    "cites": 1394,
+    "cites": 1395,
     "h": 23,
     "i10": 45,
     "works": 106,
@@ -8299,6 +8532,16 @@
      "cites": 33,
      "doi": "https://doi.org/10.1016/j.aquaeng.2022.102290",
      "first_seen": ""
+    },
+    {
+     "year": 2022,
+     "date": "2022-05-01",
+     "title": "A multi-state network to evaluate network reliability with maximal and minimal capacity vectors by using recursive sum of disjoint products",
+     "authors": "DH Huang, PC Chang, YK Lin",
+     "venue": "Expert Systems with Applications",
+     "cites": 37,
+     "doi": "https://doi.org/10.1016/j.eswa.2021.116421",
+     "first_seen": "2026-12-01"
     },
     {
      "year": 2022,
@@ -8623,21 +8866,21 @@
     {
      "year": 2013,
      "date": "2013-03-01",
-     "title": "Graphical-based reliability evaluation of multiple distinct production lines",
-     "authors": "YK Lin, PC Chang",
-     "venue": "Journal of Systems Science and Systems Engineering",
-     "cites": 3,
-     "doi": "https://doi.org/10.1007/s11518-013-5208-7",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-03-01",
      "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
      "authors": "YK Lin, PC Chang",
      "venue": "IEEE Transactions on Reliability",
      "cites": 43,
      "doi": "https://doi.org/10.1109/tr.2012.2220898",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-03-01",
+     "title": "Graphical-based reliability evaluation of multiple distinct production lines",
+     "authors": "YK Lin, PC Chang",
+     "venue": "Journal of Systems Science and Systems Engineering",
+     "cites": 3,
+     "doi": "https://doi.org/10.1007/s11518-013-5208-7",
      "first_seen": ""
     },
     {
@@ -9319,7 +9562,7 @@
    "name": "黃誠甫 Cheng-Fu Huang",
    "orcid": "0000-0002-9043-4675",
    "stats": {
-    "cites": 1140,
+    "cites": 1143,
     "h": 22,
     "i10": 39,
     "works": 113,
@@ -9942,7 +10185,7 @@
    "name": "黃鼎翔 Ding-Hsiang Huang",
    "orcid": "0000-0002-8278-0287",
    "stats": {
-    "cites": 836,
+    "cites": 837,
     "h": 17,
     "i10": 27,
     "works": 61,
@@ -10828,7 +11071,7 @@
    "name": "葉維彰 Wei-Chang Yeh",
    "orcid": "0000-0001-7393-0768",
    "stats": {
-    "cites": 10087,
+    "cites": 10099,
     "h": 55,
     "i10": 193,
     "works": 373,
@@ -11477,16 +11720,6 @@
     },
     {
      "year": 2021,
-     "date": "2021-10-01",
-     "title": "DLEA: A dynamic learning evolution algorithm for many-objective optimization",
-     "authors": "G Li, GG Wang, J Dong, WC Yeh, K Li",
-     "venue": "Information Sciences",
-     "cites": 42,
-     "doi": "https://doi.org/10.1016/j.ins.2021.05.064",
-     "first_seen": "2026-11-30"
-    },
-    {
-     "year": 2021,
      "date": "2021-07-24",
      "title": "Simplified Swarm Optimization for the Heterogeneous Fleet Vehicle Routing Problem with Time-Varying Continuous Speed Function",
      "authors": "WC Yeh, SY Tan",
@@ -11907,16 +12140,6 @@
     },
     {
      "year": 2015,
-     "date": "2015-07-01",
-     "title": "Solving reliability redundancy allocation problems with orthogonal simplified swarm optimization",
-     "authors": "WC Yeh, VYY Chung, Yun-Zhi Jiang, Xiangjian He",
-     "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
-     "cites": 2,
-     "doi": "https://doi.org/10.1109/ijcnn.2015.7280420",
-     "first_seen": "2026-11-30"
-    },
-    {
-     "year": 2015,
      "date": "2015-05-01",
      "title": "Learning of hierarchical fuzzy aggregative network using simplified swarm optimization",
      "authors": "SC Wei, TJ Yen, WC Yeh",
@@ -12314,6 +12537,16 @@
      "cites": 324,
      "doi": "https://doi.org/10.1016/j.asoc.2010.09.007",
      "first_seen": ""
+    },
+    {
+     "year": 2011,
+     "date": "2011-01-01",
+     "title": "Simplified Swarm Optimization for Life Log Data Mining",
+     "authors": "C Bae, WC Yeh, YY Chung",
+     "venue": "Lecture Notes in Electrical Engineering IT Convergence and Services",
+     "cites": 2,
+     "doi": "https://doi.org/10.1007/978-94-007-2598-0_62",
+     "first_seen": "2026-12-01"
     },
     {
      "year": 2011,
