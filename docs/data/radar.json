@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-06T11:13+08:00",
-  "since": "2026-11-29",
+  "updated": "2026-12-07T11:25+08:00",
+  "since": "2026-11-30",
   "branch": "claude/quirky-faraday-2lk8w8",
   "new_today": 4,
   "summarised": 0,
-  "total": 365
+  "total": 369
  },
  "sources": {
   "tags": [
@@ -201,6 +201,78 @@
   ]
  },
  "feed": [
+  {
+   "doi": "10.1016/j.ejor.2026.12.003",
+   "url": "https://doi.org/10.1016/j.ejor.2026.12.003",
+   "j": "ejor",
+   "journal": "European Journal of Operational Research",
+   "title": "Vehicle routing problem with collective drones in post‑disaster relief logistics",
+   "authors": "Wenhao Peng, Hengfei Yang",
+   "online": "2026-12-06",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "sfn"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-07"
+  },
+  {
+   "doi": "10.1177/1748006x261509721",
+   "url": "https://doi.org/10.1177/1748006x261509721",
+   "j": "pio",
+   "journal": "Proceedings of IMechE Part O: Journal of Risk and Reliability",
+   "title": "Large language model-based operational decision support framework for wind farm asset management",
+   "authors": "Emiel Miedema, Ype Wijnia, Ahmet E. Tatar, Christos Emmanouilidis",
+   "online": "2026-12-06",
+   "published": "2026-12-06",
+   "abstract": "Large language models (LLMs) provide new opportunities for enhancing decision support systems in industrial operations such as wind farm asset management. However, relying solely on the generic knowledge encoded in the LLM’s parameters may lead to unsatisfactory performance. The lack of domain-specific knowledge undermines the LLM’s trustworthiness and limits its practical utility, particularly in domains that carry significant risks. This has motivated approaches that ground LLM responses in domain knowledge and give the LLM access to external tools. To this end, this study develops and evaluates a neuro-symbolic framework comprising an LLM that grounds its responses in a knowledge graph and operational wind turbine data, and that can invoke a maintenance planning tool to support operations and maintenance decision-making. The evaluation outcomes indicate that the framework is able to provide informed responses to a range of asset management-related prompts through interaction with external tools to retrieve relevant knowledge and data. The findings suggest that linking knowledge graph grounding with agentic tool use contributes to dimensions of trustworthiness such as factual cor",
+   "tags": [
+    "agent",
+    "reliability",
+    "risk"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-07"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112569",
+   "url": "https://doi.org/10.1016/j.cie.2026.112569",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "Heterogeneous graph neural network-enhanced deep reinforcement learning for dual-flow collaborative scheduling in matrix assembly systems with integrated material handling",
+   "authors": "Tong Zhu, Xuemei Liu, Enze Yang",
+   "online": "2026-12-06",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "agent",
+    "pm"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-07"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112579",
+   "url": "https://doi.org/10.1016/j.cie.2026.112579",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "A hybrid genetic algorithm with reinforcement learning and local search for integrated truck scheduling and sorting operations problems in a parcel distribution centre",
+   "authors": "Dewanti Anggrahini, James C. Chen, Tzu-Li Chen",
+   "online": "2026-12-06",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "agent",
+    "pm"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-07"
+  },
   {
    "doi": "10.1016/j.matcom.2026.11.051",
    "url": "https://doi.org/10.1016/j.matcom.2026.11.051",
@@ -6513,7 +6585,7 @@
    "name": "林一貴 Yi-Kuei Lin",
    "orcid": "0000-0001-8049-5696",
    "stats": {
-    "cites": 5300,
+    "cites": 5308,
     "h": 36,
     "i10": 150,
     "works": 316,
@@ -8583,16 +8655,6 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Reliability of $k$ Separate Minimal Paths Under Both Time and Budget Constraints",
-     "authors": "Yi-Kuei Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 12,
-     "doi": "https://doi.org/10.1109/tr.2009.2035794",
-     "first_seen": ""
-    },
-    {
-     "year": 2010,
-     "date": "2010-03-01",
      "title": "A novel algorithm to evaluate the performance of stochastic transportation systems",
      "authors": "YK Lin",
      "venue": "Expert Systems with Applications",
@@ -8603,11 +8665,11 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
-     "authors": "YK Lin",
-     "venue": "Physica A: Statistical Mechanics and its Applications",
-     "cites": 7,
-     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
+     "title": "Reliability of $k$ Separate Minimal Paths Under Both Time and Budget Constraints",
+     "authors": "Yi-Kuei Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 12,
+     "doi": "https://doi.org/10.1109/tr.2009.2035794",
      "first_seen": ""
     },
     {
@@ -8618,6 +8680,16 @@
      "venue": "International Journal of Production Economics",
      "cites": 19,
      "doi": "https://doi.org/10.1016/j.ijpe.2009.10.022",
+     "first_seen": ""
+    },
+    {
+     "year": 2010,
+     "date": "2010-03-01",
+     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
+     "authors": "YK Lin",
+     "venue": "Physica A: Statistical Mechanics and its Applications",
+     "cites": 7,
+     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
      "first_seen": ""
     },
     {
@@ -9105,16 +9177,6 @@
     },
     {
      "year": 2026,
-     "date": "2026-05-01",
-     "title": "Quickest path flow network reliability evaluation with stochastic transmission time",
-     "authors": "DH Huang, CF Huang, PC Chang",
-     "venue": "Simulation Modelling Practice and Theory",
-     "cites": 1,
-     "doi": "https://doi.org/10.1016/j.simpat.2026.103271",
-     "first_seen": "2026-12-06"
-    },
-    {
-     "year": 2026,
      "date": "2026-03-31",
      "title": "A Reliability Evaluation Framework for Stochastic-Flow Hybrid Production Network with Automatic and Manual Production Lines",
      "authors": "WH Kuo, CY Yeh, PC Chang",
@@ -9202,6 +9264,16 @@
      "cites": 20,
      "doi": "https://doi.org/10.1016/j.ress.2024.110237",
      "first_seen": ""
+    },
+    {
+     "year": 2024,
+     "date": "2024-07-12",
+     "title": "Simulation-based system reliability estimation of a multi-state flow network for all possible demand levels",
+     "authors": "PC Chang, DH Huang, CF Huang",
+     "venue": "Annals of Operations Research",
+     "cites": 7,
+     "doi": "https://doi.org/10.1007/s10479-024-06141-y",
+     "first_seen": "2026-12-07"
     },
     {
      "year": 2024,
@@ -9312,6 +9384,16 @@
      "cites": 22,
      "doi": "https://doi.org/10.1016/j.simpat.2020.102192",
      "first_seen": ""
+    },
+    {
+     "year": 2020,
+     "date": "2020-08-01",
+     "title": "Methodology for Integrating Conventional and Network Reliability Evaluation",
+     "authors": "CH Huang, PC Chang, YK Lin",
+     "venue": "2020 Asia-Pacific International Symposium on Advanced Reliability and Maintenance Modeling (APARM)",
+     "cites": 0,
+     "doi": "https://doi.org/10.1109/aparm49247.2020.9209386",
+     "first_seen": "2026-12-07"
     },
     {
      "year": 2019,
@@ -9452,16 +9534,6 @@
      "cites": 2,
      "doi": "https://doi.org/10.1142/s021853931550028x",
      "first_seen": "2026-11-22"
-    },
-    {
-     "year": 2015,
-     "date": "2015-11-21",
-     "title": "System Reliability Evaluation of a Multistate Manufacturing Network",
-     "authors": "YK Lin, PC Chang, CF Huang",
-     "venue": "Springer Series in Reliability Engineering Quality and Reliability Management and Its Applications",
-     "cites": 3,
-     "doi": "https://doi.org/10.1007/978-1-4471-6778-5_5",
-     "first_seen": "2026-12-06"
     },
     {
      "year": 2015,
@@ -9809,7 +9881,7 @@
    "name": "葉承達 Cheng-Ta Yeh",
    "orcid": "0000-0003-1916-6564",
    "stats": {
-    "cites": 857,
+    "cites": 858,
     "h": 19,
     "i10": 25,
     "works": 43,
@@ -10272,7 +10344,7 @@
    "name": "黃誠甫 Cheng-Fu Huang",
    "orcid": "0000-0002-9043-4675",
    "stats": {
-    "cites": 1147,
+    "cites": 1146,
     "h": 22,
     "i10": 39,
     "works": 113,
@@ -10752,21 +10824,21 @@
     {
      "year": 2013,
      "date": "2013-10-01",
-     "title": "TRANSMISSION RELIABILITY OF A STOCHASTIC IMPERFECT VERTEX COMPUTER NETWORK WITH PACKET UNRELIABILITY AND TIME ATTRIBUTES",
-     "authors": "YK LIN, CF HUANG",
-     "venue": "International Journal of Reliability, Quality and Safety Engineering",
-     "cites": 1,
-     "doi": "https://doi.org/10.1142/s0218539313500186",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-10-01",
      "title": "Delivery reliability of computer networks for data transmission within the permitted packet error rate and latency",
      "authors": "YK Lin, CF Huang",
      "venue": "Computers & Electrical Engineering",
      "cites": 2,
      "doi": "https://doi.org/10.1016/j.compeleceng.2013.07.017",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-10-01",
+     "title": "TRANSMISSION RELIABILITY OF A STOCHASTIC IMPERFECT VERTEX COMPUTER NETWORK WITH PACKET UNRELIABILITY AND TIME ATTRIBUTES",
+     "authors": "YK LIN, CF HUANG",
+     "venue": "International Journal of Reliability, Quality and Safety Engineering",
+     "cites": 1,
+     "doi": "https://doi.org/10.1142/s0218539313500186",
      "first_seen": ""
     },
     {
@@ -10895,7 +10967,7 @@
    "name": "黃鼎翔 Ding-Hsiang Huang",
    "orcid": "0000-0002-8278-0287",
    "stats": {
-    "cites": 841,
+    "cites": 843,
     "h": 17,
     "i10": 27,
     "works": 61,
@@ -10905,22 +10977,22 @@
     {
      "year": 2027,
      "date": "2027-01-01",
-     "title": "A stochastic approach to evaluating global supply chain reliability under tariff and carbon emission considerations",
-     "authors": "DH Huang",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 2,
-     "doi": "https://doi.org/10.1016/j.ress.2026.113121",
-     "first_seen": ""
-    },
-    {
-     "year": 2027,
-     "date": "2027-01-01",
      "title": "Surrogate-assisted priority ordering optimization for joint reliability in multi-state flow networks",
      "authors": "DH Huang",
      "venue": "Engineering Applications of Artificial Intelligence",
      "cites": 0,
      "doi": "https://doi.org/10.1016/j.engappai.2026.116689",
      "first_seen": "2026-11-19"
+    },
+    {
+     "year": 2027,
+     "date": "2027-01-01",
+     "title": "A stochastic approach to evaluating global supply chain reliability under tariff and carbon emission considerations",
+     "authors": "DH Huang",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 2,
+     "doi": "https://doi.org/10.1016/j.ress.2026.113121",
+     "first_seen": ""
     },
     {
      "year": 2027,
@@ -11138,7 +11210,7 @@
      "title": "A network reliability algorithm for a stochastic flow network with non-conservation flow",
      "authors": "DH Huang",
      "venue": "Reliability Engineering & System Safety",
-     "cites": 11,
+     "cites": 12,
      "doi": "https://doi.org/10.1016/j.ress.2023.109584",
      "first_seen": ""
     },
@@ -11388,7 +11460,7 @@
    "name": "牛一峰 Yi-Feng Niu",
    "orcid": "0000-0002-7246-8089",
    "stats": {
-    "cites": 838,
+    "cites": 839,
     "h": 17,
     "i10": 24,
     "works": 48,
@@ -11551,7 +11623,7 @@
      "title": "Evaluating the transmission distance-constrained reliability for a multi-state flow network",
      "authors": "XZ Xu, RH Zhou, GL Wu, YF Niu",
      "venue": "Reliability Engineering & System Safety",
-     "cites": 11,
+     "cites": 12,
      "doi": "https://doi.org/10.1016/j.ress.2023.109900",
      "first_seen": ""
     },
@@ -11781,7 +11853,7 @@
    "name": "葉維彰 Wei-Chang Yeh",
    "orcid": "0000-0001-7393-0768",
    "stats": {
-    "cites": 10141,
+    "cites": 10149,
     "h": 55,
     "i10": 194,
     "works": 373,
@@ -12180,16 +12252,6 @@
     },
     {
      "year": 2023,
-     "date": "2023-07-01",
-     "title": "Application of LSTM based on the BAT-MCS for binary-state network approximated time-dependent reliability problems",
-     "authors": "WC Yeh, CM Du, SY Tan, M Forghani-elahabad",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 31,
-     "doi": "https://doi.org/10.1016/j.ress.2022.108954",
-     "first_seen": "2026-12-05"
-    },
-    {
-     "year": 2023,
      "date": "2023-05-01",
      "title": "An efficient factoring algorithm for the quickest path multi-state flow network reliability problem",
      "authors": "M El Khadiri, WC Yeh, H Cancela",
@@ -12470,16 +12532,6 @@
     },
     {
      "year": 2020,
-     "date": "2020-11-27",
-     "title": "Using Simplified Swarm Optimization on Multiloop Fuzzy PID Controller Tuning Design for Flow and Temperature Control System",
-     "authors": "TY Wu, YZ Jiang, YZ Su, WC Yeh",
-     "venue": "Applied Sciences",
-     "cites": 28,
-     "doi": "https://doi.org/10.3390/app10238472",
-     "first_seen": "2026-11-30"
-    },
-    {
-     "year": 2020,
      "date": "2020-11-24",
      "title": "Predicting and Modeling Wildfire Propagation Areas with BAT and Maximum-State PageRank",
      "authors": "WC Yeh, CC Kuo",
@@ -12541,21 +12593,21 @@
     {
      "year": 2019,
      "date": "2019-12-01",
-     "title": "A new harmonic continuous simplified swarm optimization",
-     "authors": "WC Yeh",
-     "venue": "Applied Soft Computing",
-     "cites": 12,
-     "doi": "https://doi.org/10.1016/j.asoc.2019.105544",
-     "first_seen": ""
-    },
-    {
-     "year": 2019,
-     "date": "2019-12-01",
      "title": "A novel boundary swarm optimization method for reliability redundancy allocation problems",
      "authors": "WC Yeh",
      "venue": "Reliability Engineering & System Safety",
      "cites": 51,
      "doi": "https://doi.org/10.1016/j.ress.2018.02.002",
+     "first_seen": ""
+    },
+    {
+     "year": 2019,
+     "date": "2019-12-01",
+     "title": "A new harmonic continuous simplified swarm optimization",
+     "authors": "WC Yeh",
+     "venue": "Applied Soft Computing",
+     "cites": 12,
+     "doi": "https://doi.org/10.1016/j.asoc.2019.105544",
      "first_seen": ""
     },
     {
@@ -12857,16 +12909,6 @@
      "cites": 42,
      "doi": "https://doi.org/10.1016/j.knosys.2015.02.022",
      "first_seen": ""
-    },
-    {
-     "year": 2015,
-     "date": "2015-07-01",
-     "title": "Solving reliability redundancy allocation problems with orthogonal simplified swarm optimization",
-     "authors": "WC Yeh, VYY Chung, Yun-Zhi Jiang, Xiangjian He",
-     "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
-     "cites": 2,
-     "doi": "https://doi.org/10.1109/ijcnn.2015.7280420",
-     "first_seen": "2026-12-06"
     },
     {
      "year": 2015,
@@ -13754,7 +13796,7 @@
    "name": "Majid Forghani-elahabad",
    "orcid": "0000-0003-1691-7633",
    "stats": {
-    "cites": 926,
+    "cites": 927,
     "h": 17,
     "i10": 27,
     "works": 67,
