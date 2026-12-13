@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-12T19:50+08:00",
-  "since": "2026-12-05",
+  "updated": "2026-12-13T17:39+08:00",
+  "since": "2026-12-06",
   "branch": "claude/quirky-faraday-2lk8w8",
-  "new_today": 9,
+  "new_today": 3,
   "summarised": 0,
-  "total": 430
+  "total": 433
  },
  "sources": {
   "tags": [
@@ -201,6 +201,57 @@
   ]
  },
  "feed": [
+  {
+   "doi": "10.1016/j.ress.2026.114086",
+   "url": "https://doi.org/10.1016/j.ress.2026.114086",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Digital Twin Modeling of Sealing Performance for Liquid Swivel under Quasi-Static Conditions—Experimental Investigation",
+   "authors": "Yang Yu, Ruilong Gao, Lei Zhou, Lina Li, Erqi Wei, Zhebin Fan",
+   "online": "2026-12-12",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "simulation"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-13"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.114087",
+   "url": "https://doi.org/10.1016/j.ress.2026.114087",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Reliability Assessment of Multi-Component Systems with Time-Varying Degradation Correlation under Multi-Type Shocks",
+   "authors": "Xuewei Shi, Zengkai Liu, Zheng Wang, Yunsai Chen, Baoping Cai",
+   "online": "2026-12-12",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-13"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112593",
+   "url": "https://doi.org/10.1016/j.cie.2026.112593",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "Safe and tight horizon bounds for time-indexed mixed integer linear programming applied to energy-efficient scheduling of flexible manufacturing systems",
+   "authors": "Mei Chen, Luca Pinciroli, Enrico Zio",
+   "online": "2026-12-12",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "pm"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-13"
+  },
   {
    "doi": "10.1007/s40997-026-01082-2",
    "url": "https://doi.org/10.1007/s40997-026-01082-2",
@@ -9240,16 +9291,6 @@
     {
      "year": 2012,
      "date": "2012-12-01",
-     "title": "Search for All Minimal Paths in a General Large Flow Network",
-     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 83,
-     "doi": "https://doi.org/10.1109/tr.2012.2220897",
-     "first_seen": ""
-    },
-    {
-     "year": 2012,
-     "date": "2012-12-01",
      "title": "Reliability evaluation of a computer network in cloud computing environment subject to maintenance budget",
      "authors": "YK Lin, PC Chang",
      "venue": "Applied Mathematics and Computation",
@@ -9265,6 +9306,16 @@
      "venue": "Computers & Industrial Engineering",
      "cites": 30,
      "doi": "https://doi.org/10.1016/j.cie.2012.06.023",
+     "first_seen": ""
+    },
+    {
+     "year": 2012,
+     "date": "2012-12-01",
+     "title": "Search for All Minimal Paths in a General Large Flow Network",
+     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 83,
+     "doi": "https://doi.org/10.1109/tr.2012.2220897",
      "first_seen": ""
     },
     {
@@ -9730,16 +9781,6 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
-     "authors": "YK Lin",
-     "venue": "Physica A: Statistical Mechanics and its Applications",
-     "cites": 7,
-     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
-     "first_seen": ""
-    },
-    {
-     "year": 2010,
-     "date": "2010-03-01",
      "title": "A stochastic model to study the system capacity for supply chains in terms of minimal cuts",
      "authors": "YK Lin",
      "venue": "International Journal of Production Economics",
@@ -9755,6 +9796,16 @@
      "venue": "IEEE Transactions on Reliability",
      "cites": 20,
      "doi": "https://doi.org/10.1109/tr.2010.2040765",
+     "first_seen": ""
+    },
+    {
+     "year": 2010,
+     "date": "2010-03-01",
+     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
+     "authors": "YK Lin",
+     "venue": "Physica A: Statistical Mechanics and its Applications",
+     "cites": 7,
+     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
      "first_seen": ""
     },
     {
@@ -9940,21 +9991,21 @@
     {
      "year": 2007,
      "date": "2007-03-01",
-     "title": "System Reliability of a Limited-Flow Network in Multicommodity Case",
-     "authors": "YK Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 5,
-     "doi": "https://doi.org/10.1109/tr.2006.884593",
-     "first_seen": ""
-    },
-    {
-     "year": 2007,
-     "date": "2007-03-01",
      "title": "Reliability Evaluation for an Information Network With Node Failure Under Cost Constraint",
      "authors": "YK Lin",
      "venue": "IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans",
      "cites": 94,
      "doi": "https://doi.org/10.1109/tsmca.2006.889478",
+     "first_seen": ""
+    },
+    {
+     "year": 2007,
+     "date": "2007-03-01",
+     "title": "System Reliability of a Limited-Flow Network in Multicommodity Case",
+     "authors": "YK Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 5,
+     "doi": "https://doi.org/10.1109/tr.2006.884593",
      "first_seen": ""
     },
     {
@@ -11898,16 +11949,6 @@
     },
     {
      "year": 2013,
-     "date": "2013-10-01",
-     "title": "System reliability evaluation of a touch panel manufacturing system with defect rate and reworking",
-     "authors": "YK Lin, CF Huang, PC Chang",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 22,
-     "doi": "https://doi.org/10.1016/j.ress.2013.04.007",
-     "first_seen": "2026-11-29"
-    },
-    {
-     "year": 2013,
      "date": "2013-08-01",
      "title": "Stochastic computer network under accuracy rate constraint from QoS viewpoint",
      "authors": "YK Lin, CF Huang",
@@ -13248,11 +13289,11 @@
     {
      "year": 2024,
      "date": "2024-01-01",
-     "title": "Simplified Swarm Optimisation for CNN Hyperparameters: A sound classification approach",
-     "authors": "WC Yeh, Z Liu",
+     "title": "Simplified swarm optimisation for CNN hyperparameters: a sound classification approach",
+     "authors": "Z Liu, WC Yeh",
      "venue": "International Journal of Web and Grid Services",
      "cites": 2,
-     "doi": "https://doi.org/10.1504/ijwgs.2024.10062236",
+     "doi": "https://doi.org/10.1504/ijwgs.2024.137557",
      "first_seen": ""
     },
     {
@@ -13544,6 +13585,16 @@
      "cites": 12,
      "doi": "https://doi.org/10.1016/j.ress.2021.107883",
      "first_seen": ""
+    },
+    {
+     "year": 2021,
+     "date": "2021-10-01",
+     "title": "DLEA: A dynamic learning evolution algorithm for many-objective optimization",
+     "authors": "G Li, GG Wang, J Dong, WC Yeh, K Li",
+     "venue": "Information Sciences",
+     "cites": 42,
+     "doi": "https://doi.org/10.1016/j.ins.2021.05.064",
+     "first_seen": "2026-12-13"
     },
     {
      "year": 2021,
@@ -14374,6 +14425,16 @@
      "cites": 2,
      "doi": "https://doi.org/10.1007/978-94-007-2598-0_62",
      "first_seen": "2026-12-08"
+    },
+    {
+     "year": 2011,
+     "date": "2011-01-01",
+     "title": "Feasible prediction in S-system models of genetic networks",
+     "authors": "WC Yeh, WB Lin, TJ Hsieh, SL Liu",
+     "venue": "Expert Systems with Applications",
+     "cites": 2,
+     "doi": "https://doi.org/10.1016/j.eswa.2010.06.042",
+     "first_seen": "2026-12-13"
     },
     {
      "year": 2010,
