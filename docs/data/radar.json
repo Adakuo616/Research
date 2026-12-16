@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-16T00:00+08:00",
+  "updated": "2026-12-16T17:49+08:00",
   "since": "2026-12-09",
   "branch": "claude/quirky-faraday-2lk8w8",
-  "new_today": 20,
+  "new_today": 7,
   "summarised": 0,
-  "total": 455
+  "total": 462
  },
  "sources": {
   "tags": [
@@ -202,6 +202,40 @@
  },
  "feed": [
   {
+   "doi": "10.1016/j.ress.2026.114066",
+   "url": "https://doi.org/10.1016/j.ress.2026.114066",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Towards end-to-end stochastic seismic response analysis via a new physics-encoded neural operator",
+   "authors": "Rongxiu Chen, Tong Zhou, Chul-Woo Kim",
+   "online": "2026-12-16",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "simulation"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-16"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.114097",
+   "url": "https://doi.org/10.1016/j.ress.2026.114097",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Reliability-Aware Customer Baseline Load Aggregation for Demand Response Settlement: A Blockchain-Empowered Federated Learning Framework",
+   "authors": "Zhiwei Li, Xiangchao Lian, Hangxin Li, Shengwei Wang",
+   "online": "2026-12-16",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-16"
+  },
+  {
    "doi": "10.1016/j.ress.2026.114064",
    "url": "https://doi.org/10.1016/j.ress.2026.114064",
    "j": "ress",
@@ -261,9 +295,11 @@
    "authors": "Dimitrios V. Bilionis, Roberta Di Bari, Ioannis Kourentzis, Stephanos Camarinopoulos, Stergios-Aristoteles Mitoulis",
    "online": "2026-12-15",
    "published": "2026-12-01",
-   "abstract": "",
+   "abstract": "Aging critical infrastructure is increasingly affected by structural deterioration, with consequences for system reliability and safety. This study develops an integrated framework coupling Performance-Based Engineering risk assessment with probabilistic life cycle assessment and life cycle costing. Its methodological contribution is the explicit representation of structural performance as a non-monotonic life-cycle process comprising deterioration, restoration and upgrading. The resulting performance states are propagated through site-specific failure risk and probabilistic material-related cost and Global Warming Potential trajectories. The framework compares six predefined proactive and reactive intervention pathways. The framework is applied to a portfolio of deteriorated telecommunication towers at 21 sites in Greece, considering strengthening and replacement with various materials. Site-specific wind hazards and structural fragilities are integrated through mean annual frequencies of failure and Monte Carlo simulation. The results challenge a central assumption in infrastructure management: proactive intervention is not always better. At low-risk sites, reactive replacement c",
    "tags": [
-    "risk"
+    "reliability",
+    "risk",
+    "simulation"
    ],
    "zh": "",
    "en": "",
@@ -348,10 +384,96 @@
    "authors": "Fernando Acebes, Javier Pajares, Liangyan Tao, José Manuel González-Varona",
    "online": "2026-12-15",
    "published": "2026-12-01",
-   "abstract": "",
+   "abstract": "Sensitivity-based activity prioritization is widely used in Schedule Risk Analysis (SRA) to guide monitoring and corrective action in project control. A common implicit premise is that the topological descriptors conventionally used to characterize project networks are sufficient to anticipate the behavior of these rankings. We show this premise is incomplete: holding precedence structure and all conventional topological descriptors (SP, AD, TF, LA) fixed, changes in temporal tightness are associated with substantial reconfiguration of sensitivity-based rankings. We introduce Project Tightness (PT), a structural-temporal descriptor capturing normalized slack outside the dominant critical path. Using 96 matched pairs of synthetic project networks (30 activities each), generated with RanGen2 and simulated with 25,000 Monte Carlo iterations, we test whether sensitivity-based rankings remain stable when precedence structure and topological descriptors (SP, AD, TF, LA) are identical but PT differs, measuring instability through rank correlations and top-k Jaccard similarity. Increases in PT are associated with substantial instability in Cruciality Index (CrI)- and Schedule Sensitivity I",
    "tags": [
     "risk",
+    "simulation",
     "pm"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-16"
+  },
+  {
+   "doi": "10.1007/s10479-026-07493-3",
+   "url": "https://doi.org/10.1007/s10479-026-07493-3",
+   "j": "aor",
+   "journal": "Annals of Operations Research",
+   "title": "Strategic supply chain network design for a semiconductor integrated device manufacturer under tariff uncertainty: a scenario-based two-stage stochastic programming approach",
+   "authors": "Myeong Seok Kang, Chul Hun Choi",
+   "online": "2026-12-15",
+   "published": "2026-12-15",
+   "abstract": "",
+   "tags": [
+    "simulation"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-16"
+  },
+  {
+   "doi": "10.1109/tr.2026.3763439",
+   "url": "https://doi.org/10.1109/tr.2026.3763439",
+   "j": "ietr",
+   "journal": "IEEE Transactions on Reliability",
+   "title": "AMW-RUL: An Adaptive Mode-Matched Wiener Framework for Remaining Useful Life Prediction under Two-Stage Degradation",
+   "authors": "Yifan Xu, Tao Luo, Liang Guo, Hongli Gao, Huiying Yin",
+   "online": "2026-12-15",
+   "published": "2026-01-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-16"
+  },
+  {
+   "doi": "10.1109/tr.2026.3763250",
+   "url": "https://doi.org/10.1109/tr.2026.3763250",
+   "j": "ietr",
+   "journal": "IEEE Transactions on Reliability",
+   "title": "Semi-supervised Pairwise Learning Based Time-varying Transfer Fault Diagnosis Method Under Incomplete Labels",
+   "authors": "Li Wang, Yiping Gao, Liang Gao, Xinyu Li",
+   "online": "2026-12-15",
+   "published": "2026-01-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-16"
+  },
+  {
+   "doi": "10.1109/tr.2026.3763654",
+   "url": "https://doi.org/10.1109/tr.2026.3763654",
+   "j": "ietr",
+   "journal": "IEEE Transactions on Reliability",
+   "title": "Reliable Open-Set Anomaly Detection under Variable Conditions via Adaptive Wavelet Techniques",
+   "authors": "Haiyang Wan, Zhuyun Chen, Xing Luo, Weichao Luo, Jian Jiao, Yi He, et al.",
+   "online": "2026-12-15",
+   "published": "2026-01-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-16"
+  },
+  {
+   "doi": "10.1109/tr.2026.3764016",
+   "url": "https://doi.org/10.1109/tr.2026.3764016",
+   "j": "ietr",
+   "journal": "IEEE Transactions on Reliability",
+   "title": "Condition-Based Opportunistic Maintenance for Structured Multi-Component Systems Consider-ing Degradation Dependence, Inspection Cross-Correlation, and Imperfect Maintenance",
+   "authors": "Yimin Wei, Hongyu Ma, Bin Feng, Jun Pan, Shengtu Chen",
+   "online": "2026-12-15",
+   "published": "2026-01-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
    ],
    "zh": "",
    "en": "",
@@ -9672,6 +9794,16 @@
     {
      "year": 2012,
      "date": "2012-12-01",
+     "title": "Search for All Minimal Paths in a General Large Flow Network",
+     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 83,
+     "doi": "https://doi.org/10.1109/tr.2012.2220897",
+     "first_seen": ""
+    },
+    {
+     "year": 2012,
+     "date": "2012-12-01",
      "title": "Reliability evaluation of a computer network in cloud computing environment subject to maintenance budget",
      "authors": "YK Lin, PC Chang",
      "venue": "Applied Mathematics and Computation",
@@ -9687,16 +9819,6 @@
      "venue": "Computers & Industrial Engineering",
      "cites": 30,
      "doi": "https://doi.org/10.1016/j.cie.2012.06.023",
-     "first_seen": ""
-    },
-    {
-     "year": 2012,
-     "date": "2012-12-01",
-     "title": "Search for All Minimal Paths in a General Large Flow Network",
-     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 83,
-     "doi": "https://doi.org/10.1109/tr.2012.2220897",
      "first_seen": ""
     },
     {
@@ -10162,11 +10284,11 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "A stochastic model to study the system capacity for supply chains in terms of minimal cuts",
-     "authors": "YK Lin",
-     "venue": "International Journal of Production Economics",
-     "cites": 19,
-     "doi": "https://doi.org/10.1016/j.ijpe.2009.10.022",
+     "title": "Spare Routing Reliability for a Stochastic Flow Network Through Two Minimal Paths Under Budget Constraint",
+     "authors": "Yi-Kuei Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 20,
+     "doi": "https://doi.org/10.1109/tr.2010.2040765",
      "first_seen": ""
     },
     {
@@ -10182,11 +10304,11 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Spare Routing Reliability for a Stochastic Flow Network Through Two Minimal Paths Under Budget Constraint",
-     "authors": "Yi-Kuei Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 20,
-     "doi": "https://doi.org/10.1109/tr.2010.2040765",
+     "title": "A stochastic model to study the system capacity for supply chains in terms of minimal cuts",
+     "authors": "YK Lin",
+     "venue": "International Journal of Production Economics",
+     "cites": 19,
+     "doi": "https://doi.org/10.1016/j.ijpe.2009.10.022",
      "first_seen": ""
     },
     {
@@ -10664,6 +10786,16 @@
     },
     {
      "year": 2026,
+     "date": "2026-05-01",
+     "title": "Quickest path flow network reliability evaluation with stochastic transmission time",
+     "authors": "DH Huang, CF Huang, PC Chang",
+     "venue": "Simulation Modelling Practice and Theory",
+     "cites": 1,
+     "doi": "https://doi.org/10.1016/j.simpat.2026.103271",
+     "first_seen": "2026-12-16"
+    },
+    {
+     "year": 2026,
      "date": "2026-03-31",
      "title": "A Reliability Evaluation Framework for Stochastic-Flow Hybrid Production Network with Automatic and Manual Production Lines",
      "authors": "WH Kuo, CY Yeh, PC Chang",
@@ -10814,16 +10946,6 @@
     },
     {
      "year": 2022,
-     "date": "2022-05-01",
-     "title": "A multi-state network to evaluate network reliability with maximal and minimal capacity vectors by using recursive sum of disjoint products",
-     "authors": "DH Huang, PC Chang, YK Lin",
-     "venue": "Expert Systems with Applications",
-     "cites": 38,
-     "doi": "https://doi.org/10.1016/j.eswa.2021.116421",
-     "first_seen": "2026-12-01"
-    },
-    {
-     "year": 2022,
      "date": "2022-04-01",
      "title": "MC-based simulation approach for two-terminal multi-state network reliability evaluation without knowing d-MCs",
      "authors": "PC Chang",
@@ -10871,6 +10993,16 @@
      "cites": 22,
      "doi": "https://doi.org/10.1016/j.simpat.2020.102192",
      "first_seen": ""
+    },
+    {
+     "year": 2020,
+     "date": "2020-08-01",
+     "title": "Methodology for Integrating Conventional and Network Reliability Evaluation",
+     "authors": "CH Huang, PC Chang, YK Lin",
+     "venue": "2020 Asia-Pacific International Symposium on Advanced Reliability and Maintenance Modeling (APARM)",
+     "cites": 0,
+     "doi": "https://doi.org/10.1109/aparm49247.2020.9209386",
+     "first_seen": "2026-12-16"
     },
     {
      "year": 2019,
@@ -11011,6 +11143,16 @@
      "cites": 2,
      "doi": "https://doi.org/10.1142/s021853931550028x",
      "first_seen": "2026-11-22"
+    },
+    {
+     "year": 2015,
+     "date": "2015-11-21",
+     "title": "System Reliability Evaluation of a Multistate Manufacturing Network",
+     "authors": "YK Lin, PC Chang, CF Huang",
+     "venue": "Springer Series in Reliability Engineering Quality and Reliability Management and Its Applications",
+     "cites": 3,
+     "doi": "https://doi.org/10.1007/978-1-4471-6778-5_5",
+     "first_seen": "2026-12-16"
     },
     {
      "year": 2015,
@@ -11265,21 +11407,21 @@
     {
      "year": 2012,
      "date": "2012-06-01",
-     "title": "Evaluation of System Reliabilities for a Maintainable Stochastic-Flow Network",
-     "authors": "YK Lin, PC Chang",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 20,
-     "doi": "https://doi.org/10.1109/tr.2012.2196170",
-     "first_seen": ""
-    },
-    {
-     "year": 2012,
-     "date": "2012-06-01",
      "title": "ESTIMATED AND ACCURATE SYSTEM RELIABILITIES OF A MAINTAINABLE COMPUTER NETWORK SUBJECT TO MAINTENANCE BUDGET",
      "authors": "YK LIN, PC CHANG",
      "venue": "Asia-Pacific Journal of Operational Research",
      "cites": 2,
      "doi": "https://doi.org/10.1142/s0217595912400210",
+     "first_seen": ""
+    },
+    {
+     "year": 2012,
+     "date": "2012-06-01",
+     "title": "Evaluation of System Reliabilities for a Maintainable Stochastic-Flow Network",
+     "authors": "YK Lin, PC Chang",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 20,
+     "doi": "https://doi.org/10.1109/tr.2012.2196170",
      "first_seen": ""
     },
     {
@@ -12301,21 +12443,21 @@
     {
      "year": 2013,
      "date": "2013-10-01",
-     "title": "Delivery reliability of computer networks for data transmission within the permitted packet error rate and latency",
-     "authors": "YK Lin, CF Huang",
-     "venue": "Computers & Electrical Engineering",
-     "cites": 2,
-     "doi": "https://doi.org/10.1016/j.compeleceng.2013.07.017",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-10-01",
      "title": "TRANSMISSION RELIABILITY OF A STOCHASTIC IMPERFECT VERTEX COMPUTER NETWORK WITH PACKET UNRELIABILITY AND TIME ATTRIBUTES",
      "authors": "YK LIN, CF HUANG",
      "venue": "International Journal of Reliability, Quality and Safety Engineering",
      "cites": 1,
      "doi": "https://doi.org/10.1142/s0218539313500186",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-10-01",
+     "title": "Delivery reliability of computer networks for data transmission within the permitted packet error rate and latency",
+     "authors": "YK Lin, CF Huang",
+     "venue": "Computers & Electrical Engineering",
+     "cites": 2,
+     "doi": "https://doi.org/10.1016/j.compeleceng.2013.07.017",
      "first_seen": ""
     },
     {
@@ -12454,22 +12596,22 @@
     {
      "year": 2027,
      "date": "2027-01-01",
-     "title": "A stochastic approach to evaluating global supply chain reliability under tariff and carbon emission considerations",
-     "authors": "DH Huang",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 2,
-     "doi": "https://doi.org/10.1016/j.ress.2026.113121",
-     "first_seen": ""
-    },
-    {
-     "year": 2027,
-     "date": "2027-01-01",
      "title": "Surrogate-assisted priority ordering optimization for joint reliability in multi-state flow networks",
      "authors": "DH Huang",
      "venue": "Engineering Applications of Artificial Intelligence",
      "cites": 0,
      "doi": "https://doi.org/10.1016/j.engappai.2026.116689",
      "first_seen": "2026-11-19"
+    },
+    {
+     "year": 2027,
+     "date": "2027-01-01",
+     "title": "A stochastic approach to evaluating global supply chain reliability under tariff and carbon emission considerations",
+     "authors": "DH Huang",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 2,
+     "doi": "https://doi.org/10.1016/j.ress.2026.113121",
+     "first_seen": ""
     },
     {
      "year": 2027,
@@ -14259,6 +14401,16 @@
     },
     {
      "year": 2017,
+     "date": "2017-01-31",
+     "title": "Simplified swarm optimisation for the solar cell models parameter estimation problem",
+     "authors": "W Yeh, P Lin, C Huang",
+     "venue": "IET Renewable Power Generation",
+     "cites": 27,
+     "doi": "https://doi.org/10.1049/iet-rpg.2016.0473",
+     "first_seen": "2026-12-16"
+    },
+    {
+     "year": 2017,
      "date": "2017-01-03",
      "title": "Correction: A New Soft Computing Method for K-Harmonic Means Clustering",
      "authors": "WC Yeh, Y Jiang, YF Chen, Z Chen",
@@ -14386,6 +14538,16 @@
      "cites": 42,
      "doi": "https://doi.org/10.1016/j.knosys.2015.02.022",
      "first_seen": ""
+    },
+    {
+     "year": 2015,
+     "date": "2015-07-01",
+     "title": "Solving reliability redundancy allocation problems with orthogonal simplified swarm optimization",
+     "authors": "WC Yeh, VYY Chung, Yun-Zhi Jiang, Xiangjian He",
+     "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
+     "cites": 2,
+     "doi": "https://doi.org/10.1109/ijcnn.2015.7280420",
+     "first_seen": "2026-12-16"
     },
     {
      "year": 2015,
