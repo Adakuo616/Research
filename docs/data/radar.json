@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-21T09:13+08:00",
-  "since": "2026-12-14",
+  "updated": "2026-12-22T11:18+08:00",
+  "since": "2026-12-15",
   "branch": "claude/quirky-faraday-2lk8w8",
-  "new_today": 2,
+  "new_today": 6,
   "summarised": 0,
-  "total": 488
+  "total": 494
  },
  "sources": {
   "tags": [
@@ -201,6 +201,109 @@
   ]
  },
  "feed": [
+  {
+   "doi": "10.1016/j.cie.2026.112604",
+   "url": "https://doi.org/10.1016/j.cie.2026.112604",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "Context-aware simulation-driven decision support for manufacturing system transformation",
+   "authors": "Akshay Goyal, Ömer Faruk Acar, Yuji Yamamoto, Ioanna Aslanidou",
+   "online": "2026-12-22",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "simulation"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-22"
+  },
+  {
+   "doi": "10.1016/j.ejor.2026.12.013",
+   "url": "https://doi.org/10.1016/j.ejor.2026.12.013",
+   "j": "ejor",
+   "journal": "European Journal of Operational Research",
+   "title": "Exploring competitive and collusive behaviors in algorithmic pricing with deep reinforcement learning",
+   "authors": "Shidi Deng, Maximilian Schiffer, Martin Bichler",
+   "online": "2026-12-21",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "agent"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-22"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.114142",
+   "url": "https://doi.org/10.1016/j.ress.2026.114142",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "From Radiation Effects to Safety-Oriented Operational Occurrence: A Physics-Informed Framework for Nanoscale SRAM-Based Field-Programmable Gate Arrays under Realistic Air Traffic",
+   "authors": "Guillaume HUBERT",
+   "online": "2026-12-21",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "risk"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-22"
+  },
+  {
+   "doi": "10.1016/j.ress.2026.114093",
+   "url": "https://doi.org/10.1016/j.ress.2026.114093",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "Degradation-driven reliability and importance analysis of two-dimensional unmanned aerial vehicle swarms",
+   "authors": "Yanjun Zhu, Yuhao Song, Hui Shi",
+   "online": "2026-12-21",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "reliability"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-22"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112607",
+   "url": "https://doi.org/10.1016/j.cie.2026.112607",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "A two-stage stochastic programming approach for optimizing wine purchasing decisions considering climatic uncertainty",
+   "authors": "Alan Toledo, Carlos A. Monardes-Concha, Elbio L. Avanzini, Mauricio Varas, Franco Basso, Raúl Pezoa",
+   "online": "2026-12-21",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "simulation"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-22"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112605",
+   "url": "https://doi.org/10.1016/j.cie.2026.112605",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "Regret-based resilience evaluation of flow shop schedules under structured operational uncertainty: A simulation-driven decision framework",
+   "authors": "Mohamed Karim Hajji",
+   "online": "2026-12-21",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "reliability",
+    "simulation"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-22"
+  },
   {
    "doi": "10.1016/j.simpat.2026.103395",
    "url": "https://doi.org/10.1016/j.simpat.2026.103395",
@@ -10734,16 +10837,6 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
-     "authors": "YK Lin",
-     "venue": "Physica A: Statistical Mechanics and its Applications",
-     "cites": 7,
-     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
-     "first_seen": ""
-    },
-    {
-     "year": 2010,
-     "date": "2010-03-01",
      "title": "A stochastic model to study the system capacity for supply chains in terms of minimal cuts",
      "authors": "YK Lin",
      "venue": "International Journal of Production Economics",
@@ -10759,6 +10852,16 @@
      "venue": "IEEE Transactions on Reliability",
      "cites": 20,
      "doi": "https://doi.org/10.1109/tr.2010.2040765",
+     "first_seen": ""
+    },
+    {
+     "year": 2010,
+     "date": "2010-03-01",
+     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
+     "authors": "YK Lin",
+     "venue": "Physica A: Statistical Mechanics and its Applications",
+     "cites": 7,
+     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
      "first_seen": ""
     },
     {
@@ -12542,16 +12645,6 @@
     },
     {
      "year": 2022,
-     "date": "2022-09-02",
-     "title": "Network reliability evaluation of manufacturing systems by using a deep learning approach",
-     "authors": "CF Huang, DH Huang, YK Lin, YF Chen",
-     "venue": "Annals of Operations Research",
-     "cites": 5,
-     "doi": "https://doi.org/10.1007/s10479-022-04911-0",
-     "first_seen": ""
-    },
-    {
-     "year": 2022,
      "date": "2022-09-01",
      "title": "Reliability Evaluation of a Cloud–Fog Computing Network Considering Transmission Mechanisms",
      "authors": "CF Huang, DH Huang, YK Lin",
@@ -12592,16 +12685,6 @@
     },
     {
      "year": 2020,
-     "date": "2020-12-01",
-     "title": "Reliability Evaluation for a Cloud Computer Network with Fog Computing",
-     "authors": "YF Chen, DH Huang, CF Huang, YK Lin",
-     "venue": "2020 IEEE 20th International Conference on Software Quality, Reliability and Security Companion (QRS-C)",
-     "cites": 2,
-     "doi": "https://doi.org/10.1109/qrs-c51114.2020.00119",
-     "first_seen": ""
-    },
-    {
-     "year": 2020,
      "date": "2020-09-01",
      "title": "Network reliability evaluation for a distributed network with edge computing",
      "authors": "CF Huang, DH Huang, YK Lin",
@@ -12618,16 +12701,6 @@
      "venue": "IEEE Transactions on Reliability",
      "cites": 10,
      "doi": "https://doi.org/10.1109/tr.2019.2924448",
-     "first_seen": ""
-    },
-    {
-     "year": 2020,
-     "date": "2020-08-01",
-     "title": "Reliability Analysis for Multi-state Projects by Decomposition Subsets",
-     "authors": "YH Chiu, CF Huang, YK Lin, DH Huang",
-     "venue": "2020 Asia-Pacific International Symposium on Advanced Reliability and Maintenance Modeling (APARM)",
-     "cites": 0,
-     "doi": "https://doi.org/10.1109/aparm49247.2020.9209401",
      "first_seen": ""
     },
     {
@@ -12682,32 +12755,12 @@
     },
     {
      "year": 2017,
-     "date": "2017-09-01",
-     "title": "Project Reliability Interval for a Stochastic Project Network Subject to Time and Budget Constraints",
-     "authors": "YK Lin, CF Huang, LCL Yeng, YL Cho",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 18,
-     "doi": "https://doi.org/10.1109/tr.2017.2713704",
-     "first_seen": ""
-    },
-    {
-     "year": 2017,
      "date": "2017-08-03",
      "title": "Evaluation of system reliability for a stochastic delivery-flow distribution network with inventory",
      "authors": "CF Huang",
      "venue": "Annals of Operations Research",
      "cites": 35,
      "doi": "https://doi.org/10.1007/s10479-017-2600-6",
-     "first_seen": ""
-    },
-    {
-     "year": 2017,
-     "date": "2017-07-05",
-     "title": "Reliability of a stochastic intermodal logistics network under spoilage and time considerations",
-     "authors": "YK Lin, CF Huang, YC Liao",
-     "venue": "Annals of Operations Research",
-     "cites": 27,
-     "doi": "https://doi.org/10.1007/s10479-017-2572-6",
      "first_seen": ""
     },
     {
@@ -12749,16 +12802,6 @@
      "cites": 3,
      "doi": "https://doi.org/10.1504/ejie.2016.075848",
      "first_seen": ""
-    },
-    {
-     "year": 2015,
-     "date": "2015-11-21",
-     "title": "System Reliability Evaluation of a Multistate Manufacturing Network",
-     "authors": "YK Lin, PC Chang, CF Huang",
-     "venue": "Springer Series in Reliability Engineering Quality and Reliability Management and Its Applications",
-     "cites": 3,
-     "doi": "https://doi.org/10.1007/978-1-4471-6778-5_5",
-     "first_seen": "2026-11-17"
     },
     {
      "year": 2015,
@@ -13026,22 +13069,22 @@
     {
      "year": 2027,
      "date": "2027-01-01",
-     "title": "A stochastic approach to evaluating global supply chain reliability under tariff and carbon emission considerations",
-     "authors": "DH Huang",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 2,
-     "doi": "https://doi.org/10.1016/j.ress.2026.113121",
-     "first_seen": ""
-    },
-    {
-     "year": 2027,
-     "date": "2027-01-01",
      "title": "Surrogate-assisted priority ordering optimization for joint reliability in multi-state flow networks",
      "authors": "DH Huang",
      "venue": "Engineering Applications of Artificial Intelligence",
      "cites": 0,
      "doi": "https://doi.org/10.1016/j.engappai.2026.116689",
      "first_seen": "2026-11-19"
+    },
+    {
+     "year": 2027,
+     "date": "2027-01-01",
+     "title": "A stochastic approach to evaluating global supply chain reliability under tariff and carbon emission considerations",
+     "authors": "DH Huang",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 2,
+     "doi": "https://doi.org/10.1016/j.ress.2026.113121",
+     "first_seen": ""
     },
     {
      "year": 2027,
@@ -13902,7 +13945,7 @@
    "name": "葉維彰 Wei-Chang Yeh",
    "orcid": "0000-0001-7393-0768",
    "stats": {
-    "cites": 10204,
+    "cites": 10205,
     "h": 55,
     "i10": 196,
     "works": 371,
@@ -14395,7 +14438,7 @@
      "title": "A Mixed-Heuristic Quantum-Inspired Simplified Swarm Optimization Algorithm for scheduling of real-time tasks in the multiprocessor system",
      "authors": "PC Su, SY Tan, Z Liu, WC Yeh",
      "venue": "Applied Soft Computing",
-     "cites": 31,
+     "cites": 32,
      "doi": "https://doi.org/10.1016/j.asoc.2022.109807",
      "first_seen": ""
     },
@@ -14461,6 +14504,16 @@
     },
     {
      "year": 2022,
+     "date": "2022-02-01",
+     "title": "Novel general active reliability redundancy allocation problems and algorithm",
+     "authors": "WC Yeh, W Zhu, SY Tan, GG Wang, YH Yeh",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 37,
+     "doi": "https://doi.org/10.1016/j.ress.2021.108167",
+     "first_seen": "2026-12-22"
+    },
+    {
+     "year": 2022,
      "date": "2022-01-01",
      "title": "Activity-on-Node Bat for Binary-State Reliability with Uncertainty Components",
      "authors": "WC Yeh, SY Tan",
@@ -14492,21 +14545,21 @@
     {
      "year": 2021,
      "date": "2021-12-01",
-     "title": "Novel Algorithm for Computing All-Pairs Homogeneity-Arc Binary-State Undirected Network Reliability",
-     "authors": "WC Yeh",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 17,
-     "doi": "https://doi.org/10.1016/j.ress.2021.107950",
-     "first_seen": ""
-    },
-    {
-     "year": 2021,
-     "date": "2021-12-01",
      "title": "A quick BAT for evaluating the reliability of binary-state networks",
      "authors": "WC Yeh",
      "venue": "Reliability Engineering & System Safety",
      "cites": 44,
      "doi": "https://doi.org/10.1016/j.ress.2021.107917",
+     "first_seen": ""
+    },
+    {
+     "year": 2021,
+     "date": "2021-12-01",
+     "title": "Novel Algorithm for Computing All-Pairs Homogeneity-Arc Binary-State Undirected Network Reliability",
+     "authors": "WC Yeh",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 17,
+     "doi": "https://doi.org/10.1016/j.ress.2021.107950",
      "first_seen": ""
     },
     {
@@ -14741,6 +14794,16 @@
     },
     {
      "year": 2019,
+     "date": "2019-03-01",
+     "title": "A Novel Multistate Minimal Cut Vectors Problem and Its Algorithm",
+     "authors": "Z Hao, WC Yeh, CF Hu",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 17,
+     "doi": "https://doi.org/10.1109/tr.2018.2867103",
+     "first_seen": "2026-12-22"
+    },
+    {
+     "year": 2019,
      "date": "2019-01-01",
      "title": "A New Node-Based Concept for Solving the Minimal Path Problem in General Networks",
      "authors": "W Zhu, WC Yeh, NN Xiong, B Sun",
@@ -14948,16 +15011,6 @@
      "cites": 42,
      "doi": "https://doi.org/10.1016/j.knosys.2015.02.022",
      "first_seen": ""
-    },
-    {
-     "year": 2015,
-     "date": "2015-07-01",
-     "title": "Solving reliability redundancy allocation problems with orthogonal simplified swarm optimization",
-     "authors": "WC Yeh, VYY Chung, Yun-Zhi Jiang, Xiangjian He",
-     "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
-     "cites": 2,
-     "doi": "https://doi.org/10.1109/ijcnn.2015.7280420",
-     "first_seen": "2026-12-21"
     },
     {
      "year": 2015,
@@ -15522,21 +15575,21 @@
     {
      "year": 2008,
      "date": "2008-03-01",
-     "title": "The Extension of Universal Generating Function Method to Search for All One-to-Many $d$-Minimal Paths of Acyclic Multi-State-Arc Flow-Conservation Networks",
-     "authors": "Wei-Chang Yeh",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 19,
-     "doi": "https://doi.org/10.1109/tr.2007.911260",
-     "first_seen": ""
-    },
-    {
-     "year": 2008,
-     "date": "2008-03-01",
      "title": "A Greedy Branch-and-Bound Inclusion-Exclusion Algorithm for Calculating the Exact Multi-State Network Reliability",
      "authors": "Wei-Chang Yeh",
      "venue": "IEEE Transactions on Reliability",
      "cites": 64,
      "doi": "https://doi.org/10.1109/tr.2008.916871",
+     "first_seen": ""
+    },
+    {
+     "year": 2008,
+     "date": "2008-03-01",
+     "title": "The Extension of Universal Generating Function Method to Search for All One-to-Many $d$-Minimal Paths of Acyclic Multi-State-Arc Flow-Conservation Networks",
+     "authors": "Wei-Chang Yeh",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 19,
+     "doi": "https://doi.org/10.1109/tr.2007.911260",
      "first_seen": ""
     },
     {
