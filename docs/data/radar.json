@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-27T09:28+08:00",
-  "since": "2026-12-20",
+  "updated": "2026-12-28T10:06+08:00",
+  "since": "2026-12-21",
   "branch": "claude/quirky-faraday-2lk8w8",
-  "new_today": 12,
+  "new_today": 2,
   "summarised": 0,
-  "total": 547
+  "total": 549
  },
  "sources": {
   "tags": [
@@ -201,6 +201,41 @@
   ]
  },
  "feed": [
+  {
+   "doi": "10.1016/j.ress.2026.114144",
+   "url": "https://doi.org/10.1016/j.ress.2026.114144",
+   "j": "ress",
+   "journal": "Reliability Engineering & System Safety",
+   "title": "An uncertainty-governed human–AI decision framework for safety-critical turbofan predictive maintenance",
+   "authors": "Javad Zarean, Seyed Mojtaba Sajadi",
+   "online": "2026-12-27",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "reliability",
+    "risk"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-28"
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112612",
+   "url": "https://doi.org/10.1016/j.cie.2026.112612",
+   "j": "cie",
+   "journal": "Computers & Industrial Engineering",
+   "title": "Navigating prolonged maritime blockages via simulating rerouting and port overload",
+   "authors": "Zihan Zhang, Xun Xiao, Zhisheng Ye, Xiaofeng Yin",
+   "online": "2026-12-27",
+   "published": "2026-12-01",
+   "abstract": "",
+   "tags": [
+    "sfn"
+   ],
+   "zh": "",
+   "en": "",
+   "added": "2026-12-28"
+  },
   {
    "doi": "10.1108/imds-12-2025-1771",
    "url": "https://doi.org/10.1108/imds-12-2025-1771",
@@ -9662,10 +9697,10 @@
    "name": "林一貴 Yi-Kuei Lin",
    "orcid": "0000-0001-8049-5696",
    "stats": {
-    "cites": 5459,
+    "cites": 5466,
     "h": 37,
     "i10": 153,
-    "works": 318,
+    "works": 321,
     "source": "OpenAlex"
    },
    "works": [
@@ -11112,21 +11147,21 @@
     {
      "year": 2013,
      "date": "2013-03-01",
-     "title": "Backup reliability of stochastic imperfect-node computer networks subject to packet accuracy rate and time constraints",
-     "authors": "YK Lin, CF Huang",
-     "venue": "International Journal of Computer Mathematics",
-     "cites": 1,
-     "doi": "https://doi.org/10.1080/00207160.2012.736616",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-03-01",
      "title": "Graphical-based reliability evaluation of multiple distinct production lines",
      "authors": "YK Lin, PC Chang",
      "venue": "Journal of Systems Science and Systems Engineering",
      "cites": 3,
      "doi": "https://doi.org/10.1007/s11518-013-5208-7",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-03-01",
+     "title": "Backup reliability of stochastic imperfect-node computer networks subject to packet accuracy rate and time constraints",
+     "authors": "YK Lin, CF Huang",
+     "venue": "International Journal of Computer Mathematics",
+     "cites": 1,
+     "doi": "https://doi.org/10.1080/00207160.2012.736616",
      "first_seen": ""
     },
     {
@@ -11272,6 +11307,16 @@
     {
      "year": 2012,
      "date": "2012-12-01",
+     "title": "Search for All Minimal Paths in a General Large Flow Network",
+     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 83,
+     "doi": "https://doi.org/10.1109/tr.2012.2220897",
+     "first_seen": ""
+    },
+    {
+     "year": 2012,
+     "date": "2012-12-01",
      "title": "Reliability evaluation of a computer network in cloud computing environment subject to maintenance budget",
      "authors": "YK Lin, PC Chang",
      "venue": "Applied Mathematics and Computation",
@@ -11287,16 +11332,6 @@
      "venue": "Computers & Industrial Engineering",
      "cites": 30,
      "doi": "https://doi.org/10.1016/j.cie.2012.06.023",
-     "first_seen": ""
-    },
-    {
-     "year": 2012,
-     "date": "2012-12-01",
-     "title": "Search for All Minimal Paths in a General Large Flow Network",
-     "authors": "Shin-Guang Chen, Yi-Kuei Lin",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 83,
-     "doi": "https://doi.org/10.1109/tr.2012.2220897",
      "first_seen": ""
     },
     {
@@ -11352,21 +11387,21 @@
     {
      "year": 2012,
      "date": "2012-10-01",
-     "title": "A multi-state computer network within transmission error rate and time constraints",
-     "authors": "YK Lin, CF Huang",
-     "venue": "Journal of the Chinese Institute of Industrial Engineers",
-     "cites": 2,
-     "doi": "https://doi.org/10.1080/10170669.2012.727479",
-     "first_seen": ""
-    },
-    {
-     "year": 2012,
-     "date": "2012-10-01",
      "title": "Approximate and accurate maintenance reliabilities of a cloud computing network with nodes failure subject to budget",
      "authors": "YK Lin, PC Chang",
      "venue": "International Journal of Production Economics",
      "cites": 6,
      "doi": "https://doi.org/10.1016/j.ijpe.2012.05.028",
+     "first_seen": ""
+    },
+    {
+     "year": 2012,
+     "date": "2012-10-01",
+     "title": "A multi-state computer network within transmission error rate and time constraints",
+     "authors": "YK Lin, CF Huang",
+     "venue": "Journal of the Chinese Institute of Industrial Engineers",
+     "cites": 2,
+     "doi": "https://doi.org/10.1080/10170669.2012.727479",
      "first_seen": ""
     },
     {
@@ -11522,21 +11557,21 @@
     {
      "year": 2011,
      "date": "2011-10-01",
-     "title": "Maximal network reliability for a stochastic power transmission network",
-     "authors": "YK Lin, CT Yeh",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 53,
-     "doi": "https://doi.org/10.1016/j.ress.2011.04.001",
-     "first_seen": ""
-    },
-    {
-     "year": 2011,
-     "date": "2011-10-01",
      "title": "RELIABILITY EVALUATION OF A MANUFACTURING NETWORK WITH REWORKING ACTION",
      "authors": "YK LIN, PC CHANG",
      "venue": "International Journal of Reliability, Quality and Safety Engineering",
      "cites": 11,
      "doi": "https://doi.org/10.1142/s0218539311004184",
+     "first_seen": ""
+    },
+    {
+     "year": 2011,
+     "date": "2011-10-01",
+     "title": "Maximal network reliability for a stochastic power transmission network",
+     "authors": "YK Lin, CT Yeh",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 53,
+     "doi": "https://doi.org/10.1016/j.ress.2011.04.001",
      "first_seen": ""
     },
     {
@@ -11772,21 +11807,21 @@
     {
      "year": 2010,
      "date": "2010-03-01",
-     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
-     "authors": "YK Lin",
-     "venue": "Physica A: Statistical Mechanics and its Applications",
-     "cites": 7,
-     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
-     "first_seen": ""
-    },
-    {
-     "year": 2010,
-     "date": "2010-03-01",
      "title": "Spare Routing Reliability for a Stochastic Flow Network Through Two Minimal Paths Under Budget Constraint",
      "authors": "Yi-Kuei Lin",
      "venue": "IEEE Transactions on Reliability",
      "cites": 20,
      "doi": "https://doi.org/10.1109/tr.2010.2040765",
+     "first_seen": ""
+    },
+    {
+     "year": 2010,
+     "date": "2010-03-01",
+     "title": "Reliability evaluation of a revised stochastic flow network with uncertain minimum time",
+     "authors": "YK Lin",
+     "venue": "Physica A: Statistical Mechanics and its Applications",
+     "cites": 7,
+     "doi": "https://doi.org/10.1016/j.physa.2009.11.014",
      "first_seen": ""
     },
     {
@@ -12245,7 +12280,7 @@
    "name": "張秉宸 Ping-Chen Chang",
    "orcid": "0000-0001-5563-2580",
    "stats": {
-    "cites": 1444,
+    "cites": 1445,
     "h": 23,
     "i10": 47,
     "works": 106,
@@ -12261,6 +12296,16 @@
      "cites": 3,
      "doi": "https://doi.org/10.1016/j.ress.2025.112088",
      "first_seen": "2026-11-05"
+    },
+    {
+     "year": 2026,
+     "date": "2026-05-01",
+     "title": "Quickest path flow network reliability evaluation with stochastic transmission time",
+     "authors": "DH Huang, CF Huang, PC Chang",
+     "venue": "Simulation Modelling Practice and Theory",
+     "cites": 1,
+     "doi": "https://doi.org/10.1016/j.simpat.2026.103271",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2026,
@@ -12291,6 +12336,26 @@
      "cites": 0,
      "doi": "https://doi.org/10.1007/978-981-95-5819-3_5",
      "first_seen": "2026-11-05"
+    },
+    {
+     "year": 2025,
+     "date": "2025-10-28",
+     "title": "Assessing Reliability for Multi-State Electricity Networks with Loss Rate Under Cost Constraint",
+     "authors": "CF Huang, DH Huang, PC Chang",
+     "venue": "International Journal of Reliability, Quality and Safety Engineering",
+     "cites": 2,
+     "doi": "https://doi.org/10.1142/s0218539325500366",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "year": 2025,
+     "date": "2025-09-17",
+     "title": "Comprehensive analysis of network reliability prediction for multistate networks with machine learning approaches",
+     "authors": "DH Huang, PC Chang, CF Huang",
+     "venue": "Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability",
+     "cites": 0,
+     "doi": "https://doi.org/10.1177/1748006x251369081",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2025,
@@ -12353,6 +12418,16 @@
      "first_seen": ""
     },
     {
+     "year": 2024,
+     "date": "2024-01-01",
+     "title": "MC-reduction simulation approach with heuristic rules for reliability estimation in a multi-state flow network",
+     "authors": "PC Chang, CF Huang, DH Huang",
+     "venue": "Simulation Modelling Practice and Theory",
+     "cites": 10,
+     "doi": "https://doi.org/10.1016/j.simpat.2023.102865",
+     "first_seen": "2026-12-28"
+    },
+    {
      "year": 2023,
      "date": "2023-11-20",
      "title": "Reliability evaluation for time-based stochastic manufacturing networks with time-dependent reliability",
@@ -12374,6 +12449,16 @@
     },
     {
      "year": 2022,
+     "date": "2022-05-01",
+     "title": "A multi-state network to evaluate network reliability with maximal and minimal capacity vectors by using recursive sum of disjoint products",
+     "authors": "DH Huang, PC Chang, YK Lin",
+     "venue": "Expert Systems with Applications",
+     "cites": 40,
+     "doi": "https://doi.org/10.1016/j.eswa.2021.116421",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "year": 2022,
      "date": "2022-04-01",
      "title": "MC-based simulation approach for two-terminal multi-state network reliability evaluation without knowing d-MCs",
      "authors": "PC Chang",
@@ -12385,21 +12470,21 @@
     {
      "year": 2022,
      "date": "2022-02-01",
-     "title": "Theory and applications of an integrated model for capacitated-flow network reliability analysis",
-     "authors": "PC Chang",
-     "venue": "Computers & Industrial Engineering",
-     "cites": 20,
-     "doi": "https://doi.org/10.1016/j.cie.2021.107877",
-     "first_seen": ""
-    },
-    {
-     "year": 2022,
-     "date": "2022-02-01",
      "title": "Simulation approaches for multi-state network reliability estimation: Practical applications",
      "authors": "PC Chang",
      "venue": "Simulation Modelling Practice and Theory",
      "cites": 16,
      "doi": "https://doi.org/10.1016/j.simpat.2021.102457",
+     "first_seen": ""
+    },
+    {
+     "year": 2022,
+     "date": "2022-02-01",
+     "title": "Theory and applications of an integrated model for capacitated-flow network reliability analysis",
+     "authors": "PC Chang",
+     "venue": "Computers & Industrial Engineering",
+     "cites": 20,
+     "doi": "https://doi.org/10.1016/j.cie.2021.107877",
      "first_seen": ""
     },
     {
@@ -12421,6 +12506,16 @@
      "cites": 22,
      "doi": "https://doi.org/10.1016/j.simpat.2020.102192",
      "first_seen": "2026-12-24"
+    },
+    {
+     "year": 2020,
+     "date": "2020-08-01",
+     "title": "Methodology for Integrating Conventional and Network Reliability Evaluation",
+     "authors": "CH Huang, PC Chang, YK Lin",
+     "venue": "2020 Asia-Pacific International Symposium on Advanced Reliability and Maintenance Modeling (APARM)",
+     "cites": 0,
+     "doi": "https://doi.org/10.1109/aparm49247.2020.9209386",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2019,
@@ -12453,6 +12548,16 @@
      "first_seen": "2026-12-24"
     },
     {
+     "year": 2018,
+     "date": "2018-06-06",
+     "title": "System Reliability Estimation for a Manufacturing Network with Joint Buffers",
+     "authors": "PC Chang, CC Wu, CT Lee",
+     "venue": "International Journal of Reliability, Quality and Safety Engineering",
+     "cites": 6,
+     "doi": "https://doi.org/10.1142/s0218539318500201",
+     "first_seen": "2026-12-28"
+    },
+    {
      "year": 2017,
      "date": "2017-11-30",
      "title": "Cost-oriented component redundancy allocation for a communication system subject to correlated failures and a transmission reliability threshold",
@@ -12461,6 +12566,16 @@
      "cites": 1,
      "doi": "https://doi.org/10.1177/1748006x17742778",
      "first_seen": "2026-12-24"
+    },
+    {
+     "year": 2017,
+     "date": "2017-09-06",
+     "title": "Reliability interval for a stochastic project network constrained by budget and time",
+     "authors": "YK Lin, PC Chang, YL Cho",
+     "venue": "Quality Technology & Quantitative Management",
+     "cites": 6,
+     "doi": "https://doi.org/10.1080/16843703.2017.1369651",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2017,
@@ -12531,6 +12646,26 @@
      "cites": 3,
      "doi": "https://doi.org/10.1080/23302674.2015.1116636",
      "first_seen": ""
+    },
+    {
+     "year": 2015,
+     "date": "2015-12-01",
+     "title": "Confidence-Based Reliability Evaluation of Multistate Production Network with Process Improvement",
+     "authors": "SW Sun, PC Chang, YK Lin",
+     "venue": "International Journal of Reliability, Quality and Safety Engineering",
+     "cites": 3,
+     "doi": "https://doi.org/10.1142/s021853931550028x",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "year": 2015,
+     "date": "2015-11-21",
+     "title": "System Reliability Evaluation of a Multistate Manufacturing Network",
+     "authors": "YK Lin, PC Chang, CF Huang",
+     "venue": "Springer Series in Reliability Engineering Quality and Reliability Management and Its Applications",
+     "cites": 3,
+     "doi": "https://doi.org/10.1007/978-1-4471-6778-5_5",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2015,
@@ -12645,21 +12780,21 @@
     {
      "year": 2013,
      "date": "2013-03-01",
-     "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
-     "authors": "YK Lin, PC Chang",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 43,
-     "doi": "https://doi.org/10.1109/tr.2012.2220898",
-     "first_seen": ""
-    },
-    {
-     "year": 2013,
-     "date": "2013-03-01",
      "title": "Graphical-based reliability evaluation of multiple distinct production lines",
      "authors": "YK Lin, PC Chang",
      "venue": "Journal of Systems Science and Systems Engineering",
      "cites": 3,
      "doi": "https://doi.org/10.1007/s11518-013-5208-7",
+     "first_seen": ""
+    },
+    {
+     "year": 2013,
+     "date": "2013-03-01",
+     "title": "A Novel Reliability Evaluation Technique for Stochastic-Flow Manufacturing Networks With Multiple Production Lines",
+     "authors": "YK Lin, PC Chang",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 43,
+     "doi": "https://doi.org/10.1109/tr.2012.2220898",
      "first_seen": ""
     },
     {
@@ -12681,6 +12816,16 @@
      "cites": 17,
      "doi": "https://doi.org/10.1016/j.ress.2012.08.008",
      "first_seen": "2026-12-24"
+    },
+    {
+     "year": 2013,
+     "date": "2013-01-01",
+     "title": "System Reliability and Decision Making for a Production System with Intersectional Lines",
+     "authors": "YK Lin, PC Chang, KJ Hsueh",
+     "venue": "Proceedings of the Institute of Industrial Engineers Asian Conference 2013",
+     "cites": 0,
+     "doi": "https://doi.org/10.1007/978-981-4451-98-7_31",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2012,
@@ -13954,7 +14099,7 @@
    "name": "黃鼎翔 Ding-Hsiang Huang",
    "orcid": "0000-0002-8278-0287",
    "stats": {
-    "cites": 859,
+    "cites": 860,
     "h": 17,
     "i10": 29,
     "works": 62,
@@ -14447,7 +14592,7 @@
    "name": "牛一峰 Yi-Feng Niu",
    "orcid": "0000-0002-7246-8089",
    "stats": {
-    "cites": 861,
+    "cites": 862,
     "h": 17,
     "i10": 25,
     "works": 49,
@@ -14879,16 +15024,6 @@
     },
     {
      "year": 2026,
-     "date": "2026-05-12",
-     "title": "Machine learning based estimation of binary state network reliability under varying data availability",
-     "authors": "WC Yeh, M Forghani-elahabad, A Kumar",
-     "venue": "Discover Artificial Intelligence",
-     "cites": 2,
-     "doi": "https://doi.org/10.1007/s44163-026-01182-7",
-     "first_seen": "2026-12-19"
-    },
-    {
-     "year": 2026,
      "date": "2026-05-07",
      "title": "Efficiently finding earliest and latest paths via binary weighting in multi-objective network routing",
      "authors": "WC Yeh, M Forghani-elahabad, A Kumar",
@@ -15046,16 +15181,6 @@
      "cites": 8,
      "doi": "https://doi.org/10.1016/j.ress.2025.110916",
      "first_seen": ""
-    },
-    {
-     "year": 2025,
-     "date": "2025-06-11",
-     "title": "A Lightweight Breast Cancer Mass Classification Model Utilizing Simplified Swarm Optimization and Knowledge Distillation",
-     "authors": "WC Yeh, WC Shia, YT Hsu, CH Huang, YS Lee",
-     "venue": "Bioengineering",
-     "cites": 8,
-     "doi": "https://doi.org/10.3390/bioengineering12060640",
-     "first_seen": "2026-11-14"
     },
     {
      "year": 2025,
@@ -15440,21 +15565,21 @@
     {
      "year": 2021,
      "date": "2021-12-01",
-     "title": "A quick BAT for evaluating the reliability of binary-state networks",
-     "authors": "WC Yeh",
-     "venue": "Reliability Engineering & System Safety",
-     "cites": 44,
-     "doi": "https://doi.org/10.1016/j.ress.2021.107917",
-     "first_seen": ""
-    },
-    {
-     "year": 2021,
-     "date": "2021-12-01",
      "title": "Novel Algorithm for Computing All-Pairs Homogeneity-Arc Binary-State Undirected Network Reliability",
      "authors": "WC Yeh",
      "venue": "Reliability Engineering & System Safety",
      "cites": 17,
      "doi": "https://doi.org/10.1016/j.ress.2021.107950",
+     "first_seen": ""
+    },
+    {
+     "year": 2021,
+     "date": "2021-12-01",
+     "title": "A quick BAT for evaluating the reliability of binary-state networks",
+     "authors": "WC Yeh",
+     "venue": "Reliability Engineering & System Safety",
+     "cites": 44,
+     "doi": "https://doi.org/10.1016/j.ress.2021.107917",
      "first_seen": ""
     },
     {
@@ -15473,7 +15598,7 @@
      "title": "The Vehicle Routing Problem: State-of-the-Art Classification and Review",
      "authors": "SY Tan, WC Yeh",
      "venue": "Applied Sciences",
-     "cites": 104,
+     "cites": 105,
      "doi": "https://doi.org/10.3390/app112110295",
      "first_seen": ""
     },
@@ -15590,21 +15715,21 @@
     {
      "year": 2019,
      "date": "2019-12-01",
-     "title": "A new harmonic continuous simplified swarm optimization",
-     "authors": "WC Yeh",
-     "venue": "Applied Soft Computing",
-     "cites": 12,
-     "doi": "https://doi.org/10.1016/j.asoc.2019.105544",
-     "first_seen": ""
-    },
-    {
-     "year": 2019,
-     "date": "2019-12-01",
      "title": "A novel boundary swarm optimization method for reliability redundancy allocation problems",
      "authors": "WC Yeh",
      "venue": "Reliability Engineering & System Safety",
      "cites": 51,
      "doi": "https://doi.org/10.1016/j.ress.2018.02.002",
+     "first_seen": ""
+    },
+    {
+     "year": 2019,
+     "date": "2019-12-01",
+     "title": "A new harmonic continuous simplified swarm optimization",
+     "authors": "WC Yeh",
+     "venue": "Applied Soft Computing",
+     "cites": 12,
+     "doi": "https://doi.org/10.1016/j.asoc.2019.105544",
      "first_seen": ""
     },
     {
@@ -15686,6 +15811,16 @@
      "cites": 7,
      "doi": "https://doi.org/10.3390/electronics8050539",
      "first_seen": ""
+    },
+    {
+     "year": 2019,
+     "date": "2019-03-01",
+     "title": "A Novel Multistate Minimal Cut Vectors Problem and Its Algorithm",
+     "authors": "Z Hao, WC Yeh, CF Hu",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 17,
+     "doi": "https://doi.org/10.1109/tr.2018.2867103",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2019,
@@ -15896,6 +16031,16 @@
      "cites": 42,
      "doi": "https://doi.org/10.1016/j.knosys.2015.02.022",
      "first_seen": ""
+    },
+    {
+     "year": 2015,
+     "date": "2015-07-01",
+     "title": "Solving reliability redundancy allocation problems with orthogonal simplified swarm optimization",
+     "authors": "WC Yeh, VYY Chung, Yun-Zhi Jiang, Xiangjian He",
+     "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
+     "cites": 2,
+     "doi": "https://doi.org/10.1109/ijcnn.2015.7280420",
+     "first_seen": "2026-12-28"
     },
     {
      "year": 2015,
@@ -16470,21 +16615,21 @@
     {
      "year": 2008,
      "date": "2008-03-01",
-     "title": "A Greedy Branch-and-Bound Inclusion-Exclusion Algorithm for Calculating the Exact Multi-State Network Reliability",
-     "authors": "Wei-Chang Yeh",
-     "venue": "IEEE Transactions on Reliability",
-     "cites": 64,
-     "doi": "https://doi.org/10.1109/tr.2008.916871",
-     "first_seen": ""
-    },
-    {
-     "year": 2008,
-     "date": "2008-03-01",
      "title": "The Extension of Universal Generating Function Method to Search for All One-to-Many $d$-Minimal Paths of Acyclic Multi-State-Arc Flow-Conservation Networks",
      "authors": "Wei-Chang Yeh",
      "venue": "IEEE Transactions on Reliability",
      "cites": 19,
      "doi": "https://doi.org/10.1109/tr.2007.911260",
+     "first_seen": ""
+    },
+    {
+     "year": 2008,
+     "date": "2008-03-01",
+     "title": "A Greedy Branch-and-Bound Inclusion-Exclusion Algorithm for Calculating the Exact Multi-State Network Reliability",
+     "authors": "Wei-Chang Yeh",
+     "venue": "IEEE Transactions on Reliability",
+     "cites": 64,
+     "doi": "https://doi.org/10.1109/tr.2008.916871",
      "first_seen": ""
     },
     {
@@ -17702,16 +17847,6 @@
      "first_seen": ""
     },
     {
-     "doi": "10.1007/978-3-540-24685-5_102",
-     "title": "On Algorithm for All-Pairs Most Reliable Quickest Paths",
-     "year": 2004,
-     "cites": 0,
-     "venue": "Lecture Notes in Computer Science Computational Science - ICCS 2004",
-     "authors": "Young-Cheol Bang, Inki Hong, Hyunseung Choo",
-     "group": "reliability",
-     "first_seen": ""
-    },
-    {
      "doi": "10.1007/978-3-540-24707-4_126",
      "title": "On Algorithms for Minimum-Cost Quickest Paths with Multiple Delay-Bounds",
      "year": 2004,
@@ -17719,6 +17854,16 @@
      "venue": "Lecture Notes in Computer Science Computational Science and Its Applications – ICCSA 2004",
      "authors": "Young-Cheol Bang, Inki Hong, Sungchang Lee, Byungjun Ahn",
      "group": "algorithm",
+     "first_seen": ""
+    },
+    {
+     "doi": "10.1007/978-3-540-24685-5_102",
+     "title": "On Algorithm for All-Pairs Most Reliable Quickest Paths",
+     "year": 2004,
+     "cites": 0,
+     "venue": "Lecture Notes in Computer Science Computational Science - ICCS 2004",
+     "authors": "Young-Cheol Bang, Inki Hong, Hyunseung Choo",
+     "group": "reliability",
      "first_seen": ""
     },
     {
